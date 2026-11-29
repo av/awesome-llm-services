@@ -1306,6 +1306,10 @@ Fastest way to deploy Physical AI on your edge devices. Manages model servers an
 <a href="https://github.com/supercorp-ai/supergateway"><img src="https://img.shields.io/github/v/release/supercorp-ai/supergateway?style=flat&label=release&color=7d8590" alt="supercorp-ai/supergateway release"></a> <a href="https://github.com/supercorp-ai/supergateway"><img src="https://img.shields.io/github/license/supercorp-ai/supergateway?style=flat&label=license&color=7d8590" alt="supercorp-ai/supergateway license"></a> &nbsp; <img src="https://img.shields.io/badge/Satellite-000000?style=flat" alt="Satellite"> <img src="https://img.shields.io/badge/CLI-000000?style=flat" alt="CLI"> <img src="https://img.shields.io/badge/Tools-000000?style=flat" alt="Tools"> <img src="https://img.shields.io/badge/Infra-000000?style=flat" alt="Infra"><br>
 A simple and powerful API gateway for LLMs.
 
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework for ontology-guided extraction, source attribution, citation-aware answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; local MCP install: `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
+
 ## Contributing
 
 This list is auto-generated from [Harbor's service metadata](https://github.com/av/harbor) and [locally reviewed submissions](./assets/curation.json).
