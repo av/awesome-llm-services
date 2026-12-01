@@ -917,11 +917,11 @@
     "updated_at": "2026-11-06T06:13:30.167Z"
   },
   "huggingface/speech-to-speech": {
-    "stars": 13776,
-    "lastCommit": "2026-11-23",
-    "openIssues": 37,
-    "totalIssues": 270,
-    "updated_at": "2026-11-24T06:13:24.562Z"
+    "stars": 13819,
+    "lastCommit": "2026-11-30",
+    "openIssues": 47,
+    "totalIssues": 288,
+    "updated_at": "2026-12-01T06:18:04.588Z"
   },
   "pluja/whishper": {
     "stars": 3101,
