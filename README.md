@@ -52,7 +52,7 @@ The all-in-one Desktop & Docker AI application with built-in RAG, AI agents, and
 All-in-one agentic chatbot platform for multi-LLM conversations across messaging platforms with plugin system.
 
 #### **[Atlas UI 3](https://github.com/sandialabs/atlas-ui-3)**<br>
-<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 30% &nbsp; <img src="./assets/star-b0.svg" width="16" height="16" style="vertical-align: middle;"> 49 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 423 (34 open, 389 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-26<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 31% &nbsp; <img src="./assets/star-b0.svg" width="16" height="16" style="vertical-align: middle;"> 50 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 427 (34 open, 393 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-02<br>
 <a href="https://github.com/sandialabs/atlas-ui-3"><img src="https://img.shields.io/github/v/release/sandialabs/atlas-ui-3?style=flat&label=release&color=7d8590" alt="sandialabs/atlas-ui-3 release"></a> <a href="https://github.com/sandialabs/atlas-ui-3"><img src="https://img.shields.io/github/license/sandialabs/atlas-ui-3?style=flat&label=license&color=7d8590" alt="sandialabs/atlas-ui-3 license"></a> &nbsp; <img src="https://img.shields.io/badge/Frontend-000000?style=flat" alt="Frontend"><br>
 Self-hosted multi-provider chat interface with MCP tools and agentic workflows, developed at Sandia National Laboratories.
 
@@ -77,7 +77,7 @@ Private AI chat and workflow workspace with local-model discovery. Knowledge bas
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.
 
 #### **[ENZO](https://github.com/theguysudo/ENZO)**<br>
-<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 37% &nbsp; <img src="./assets/star-b1.svg" width="16" height="16" style="vertical-align: middle;"> 123 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 7 (5 open, 2 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-26<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 39% &nbsp; <img src="./assets/star-b1.svg" width="16" height="16" style="vertical-align: middle;"> 125 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 7 (5 open, 2 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-02<br>
 <a href="https://github.com/theguysudo/ENZO"><img src="https://img.shields.io/github/v/release/theguysudo/ENZO?style=flat&label=release&color=7d8590" alt="theguysudo/ENZO release"></a> <a href="https://github.com/theguysudo/ENZO"><img src="https://img.shields.io/github/license/theguysudo/ENZO?style=flat&label=license&color=7d8590" alt="theguysudo/ENZO license"></a> &nbsp; <img src="https://img.shields.io/badge/Frontend-000000?style=flat" alt="Frontend"><br>
 Self-hosted AI workspace with chat, agents, and skills using your own provider keys or an OpenAI-compatible local endpoint.
 
@@ -132,7 +132,7 @@ Open Source AI Platform with Chat UI, RAG, MCP support, and 40+ document connect
 widely adopted and feature rich web interface for interacting with LLMs. Supports OpenAI-compatible and Ollama backends, multi-users, multi-model chats, custom prompts, TTS, Web RAG, RAG, and much much more.
 
 #### **[OpenAgent](https://github.com/the-open-agent/openagent)**<br>
-<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 57% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 5.8k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 0 (0 open, 0 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-06<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 69% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 5.8k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 762 (47 open, 715 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-02<br>
 <a href="https://github.com/the-open-agent/openagent"><img src="https://img.shields.io/github/v/release/the-open-agent/openagent?style=flat&label=release&color=7d8590" alt="the-open-agent/openagent release"></a> <a href="https://github.com/the-open-agent/openagent"><img src="https://img.shields.io/github/license/the-open-agent/openagent?style=flat&label=license&color=7d8590" alt="the-open-agent/openagent license"></a> &nbsp; <img src="https://img.shields.io/badge/Frontend-000000?style=flat" alt="Frontend"><br>
 Self-hosted AI assistant with local-model support, knowledge bases, agent tools, and workflow automation.
 
@@ -215,7 +215,7 @@ Local AI server with LLM chat, speech-to-text, text-to-speech, and image generat
 LLM inference in C/C++
 
 #### **[LLMKube](https://github.com/defilantech/LLMKube)**<br>
-<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 43% &nbsp; <img src="./assets/star-b1.svg" width="16" height="16" style="vertical-align: middle;"> 268 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 1.0k (81 open, 944 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-26<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 45% &nbsp; <img src="./assets/star-b1.svg" width="16" height="16" style="vertical-align: middle;"> 275 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 1.0k (78 open, 956 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-01<br>
 <a href="https://github.com/defilantech/LLMKube"><img src="https://img.shields.io/github/v/release/defilantech/LLMKube?style=flat&label=release&color=7d8590" alt="defilantech/LLMKube release"></a> <a href="https://github.com/defilantech/LLMKube"><img src="https://img.shields.io/github/license/defilantech/LLMKube?style=flat&label=license&color=7d8590" alt="defilantech/LLMKube license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"><br>
 Kubernetes operator for llama.cpp inference with model management, GPU support, Helm deployment, and an OpenAI-compatible API.
 
@@ -374,7 +374,7 @@ Create Linux commands from natural language, in the shell.
 Knowledge engine for AI agent memory. Transforms documents into searchable graphs and vectors with built-in pipelines.
 
 #### **[CorvinOS](https://github.com/CorvinLabs/CorvinOS)**<br>
-<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 24% &nbsp; <img src="./assets/star-b0.svg" width="16" height="16" style="vertical-align: middle;"> 25 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 1 (1 open, 0 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-23<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 25% &nbsp; <img src="./assets/star-b0.svg" width="16" height="16" style="vertical-align: middle;"> 26 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 1 (0 open, 1 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-29<br>
 <a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/github/v/release/CorvinLabs/CorvinOS?style=flat&label=release&color=7d8590" alt="CorvinLabs/CorvinOS release"></a> <a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/github/license/CorvinLabs/CorvinOS?style=flat&label=license&color=7d8590" alt="CorvinLabs/CorvinOS license"></a> &nbsp; <img src="https://img.shields.io/badge/Satellite-000000?style=flat" alt="Satellite"><br>
 Self-hosted assistant connecting Ollama and other model providers to messaging platforms, with consent controls and audit logging.
 
@@ -931,7 +931,7 @@ LLM proxy that can aggregate multiple inference APIs together into a single endp
 Runs multiple llama.cpp servers on demand for seamless switching between them.
 
 #### **[llm-swarm-router](https://github.com/matthewdcage/llm-swarm-router)**<br>
-<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 22% &nbsp; <img src="./assets/star-b0.svg" width="16" height="16" style="vertical-align: middle;"> 27 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 64 (61 open, 3 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-10<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 23% &nbsp; <img src="./assets/star-b0.svg" width="16" height="16" style="vertical-align: middle;"> 28 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 64 (61 open, 3 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-10<br>
 <a href="https://github.com/matthewdcage/llm-swarm-router"><img src="https://img.shields.io/github/v/release/matthewdcage/llm-swarm-router?style=flat&label=release&color=7d8590" alt="matthewdcage/llm-swarm-router release"></a> <a href="https://github.com/matthewdcage/llm-swarm-router"><img src="https://img.shields.io/github/license/matthewdcage/llm-swarm-router?style=flat&label=license&color=7d8590" alt="matthewdcage/llm-swarm-router license"></a> &nbsp; <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
 Self-hosted LAN mesh router for local LLM backends, exposing OpenAI-compatible and Anthropic Messages APIs.
 
@@ -981,7 +981,7 @@ Optimising LLM proxy that implements many advanced workflows to boost the perfor
 Model Context Protocol (MCP) server for Robot Operating System (ROS). Connects LLMs to robots.
 
 #### **[Routerly](https://github.com/Inebrio/Routerly)**<br>
-<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 30% &nbsp; <img src="./assets/star-b1.svg" width="16" height="16" style="vertical-align: middle;"> 111 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 54 (11 open, 43 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-04<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 37% &nbsp; <img src="./assets/star-b1.svg" width="16" height="16" style="vertical-align: middle;"> 111 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 55 (2 open, 53 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-30<br>
 <a href="https://github.com/Inebrio/Routerly"><img src="https://img.shields.io/github/v/release/Inebrio/Routerly?style=flat&label=release&color=7d8590" alt="Inebrio/Routerly release"></a> <a href="https://github.com/Inebrio/Routerly"><img src="https://img.shields.io/github/license/Inebrio/Routerly?style=flat&label=license&color=7d8590" alt="Inebrio/Routerly license"></a> &nbsp; <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
 Self-hosted OpenAI- and Anthropic-compatible gateway with routing policies, cost tracking, and budget enforcement.
 
