@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <img src="https://img.shields.io/badge/services-155%2B-blue" alt="Services">
+  <img src="https://img.shields.io/badge/services-157%2B-blue" alt="Services">
   <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fav%2Fawesome-llm-services"><img src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Fav%2Fawesome-llm-services&countColor=%23263759&style=flat" /></a>
   <a href="https://discord.gg/8nDRphrhSF"><img src="https://img.shields.io/badge/Discord-Harbor-blue?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/av/harbor"><img src="https://img.shields.io/badge/av-Harbor-black.svg" alt="av/harbor repo link"></a>
 </p>
 
-A list of **155+** LLM services, tools, and infrastructure for running AI locally. Criteria for inclusion:
+A list of **157+** LLM services, tools, and infrastructure for running AI locally. Criteria for inclusion:
 - Open Source
 - Self-hostable
 - Friendly to containerization (Docker, Podman, etc.)
@@ -26,10 +26,10 @@ Added in this review: [Atlas UI 3](https://github.com/sandialabs/atlas-ui-3), [E
 ## Contents
 
 - [<img src="./assets/message-square.svg" width="16" height="16" style="vertical-align: middle;"> Frontends](#-frontends) - Chat interfaces and web UIs (23)
-- [<img src="./assets/cpu.svg" width="16" height="16" style="vertical-align: middle;"> Backends](#-backends) - Inference engines and model servers (27)
+- [<img src="./assets/cpu.svg" width="16" height="16" style="vertical-align: middle;"> Backends](#-backends) - Inference engines and model servers (29)
 - [<img src="./assets/satellite.svg" width="16" height="16" style="vertical-align: middle;"> Satellites](#-satellites) - Companion services and integrations (97)
 - [<img src="./assets/workflow.svg" width="16" height="16" style="vertical-align: middle;"> Workflow & Automation](#-workflow--automation) - Visual programming platforms (13)
-- [<img src="./assets/plug.svg" width="16" height="16" style="vertical-align: middle;"> API & Proxies](#-api--proxies) - LLM gateways and aggregators (31)
+- [<img src="./assets/plug.svg" width="16" height="16" style="vertical-align: middle;"> API & Proxies](#-api--proxies) - LLM gateways and aggregators (32)
 - [<img src="./assets/audio-lines.svg" width="16" height="16" style="vertical-align: middle;"> Audio & Speech](#-audio--speech) - TTS and STT services (6)
 - [<img src="./assets/terminal.svg" width="16" height="16" style="vertical-align: middle;"> CLI Tools](#-cli-tools) - Terminal-based LLM tools (24)
 - [<img src="./assets/flask-conical.svg" width="16" height="16" style="vertical-align: middle;"> Evaluation](#-evaluation) - Benchmarking and testing (4)
@@ -179,6 +179,11 @@ Chandra 2 OCR served with vLLM: document and image to structured markdown, HTML 
 <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
 Docker-managed local model runner exposed to Harbor as an OpenAI-compatible backend.
 
+#### <img src="https://raw.githubusercontent.com/antirez/ds4/main/logo.svg" width="14" height="14" style="vertical-align: middle;"> **[DwarfStar (ds4)](https://github.com/antirez/ds4)**<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 79% &nbsp; <img src="./assets/star-b3.svg" width="16" height="16" style="vertical-align: middle;"> 24.5k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 482 (330 open, 152 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-07<br>
+<a href="https://github.com/antirez/ds4"><img src="https://img.shields.io/github/v/release/antirez/ds4?style=flat&label=release&color=7d8590" alt="antirez/ds4 release"></a> <a href="https://github.com/antirez/ds4"><img src="https://img.shields.io/github/license/antirez/ds4?style=flat&label=license&color=7d8590" alt="antirez/ds4 license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"><br>
+Native inference engine by antirez for DeepSeek V4, GLM 5.x and Qwen4, tuned for Strix Halo, DGX Spark and Apple Silicon.
+
 #### <img src="https://github.com/fedirz.png?size=200" width="14" height="14" style="vertical-align: middle;"> **[faster-whisper-server](https://github.com/fedirz/faster-whisper-server)**<br>
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 11% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 3.8k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 334 (110 open, 224 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-04-18<br>
 <a href="https://github.com/fedirz/faster-whisper-server"><img src="https://img.shields.io/github/v/release/fedirz/faster-whisper-server?style=flat&label=release&color=7d8590" alt="fedirz/faster-whisper-server release"></a> <a href="https://github.com/fedirz/faster-whisper-server"><img src="https://img.shields.io/github/license/fedirz/faster-whisper-server?style=flat&label=license&color=7d8590" alt="fedirz/faster-whisper-server license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/Audio-000000?style=flat" alt="Audio"> <img src="https://img.shields.io/badge/Partial%20Support-000000?style=flat" alt="Partial Support"><br>
@@ -273,6 +278,11 @@ an OpenAI API-compatible speech server (formerly `faster-whisper-server`), both 
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 71% &nbsp; <img src="./assets/star-b3.svg" width="16" height="16" style="vertical-align: middle;"> 13.8k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 288 (47 open, 241 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-30<br>
 <a href="https://github.com/huggingface/speech-to-speech"><img src="https://img.shields.io/github/v/release/huggingface/speech-to-speech?style=flat&label=release&color=7d8590" alt="huggingface/speech-to-speech release"></a> <a href="https://github.com/huggingface/speech-to-speech"><img src="https://img.shields.io/github/license/huggingface/speech-to-speech?style=flat&label=license&color=7d8590" alt="huggingface/speech-to-speech license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/Audio-000000?style=flat" alt="Audio"> <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
 Modular realtime voice pipeline (VAD, STT, LLM, TTS) exposing an OpenAI Realtime-compatible WebSocket API.
+
+#### <img src="https://github.com/Niko1221.png?size=200" width="14" height="14" style="vertical-align: middle;"> **[Strata](https://github.com/Niko1221/Strata)**<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 86% &nbsp; <img src="./assets/star-b3.svg" width="16" height="16" style="vertical-align: middle;"> 56.7k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 4.5k (1.4k open, 3.0k closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-07<br>
+<a href="https://github.com/Niko1221/Strata"><img src="https://img.shields.io/github/v/release/Niko1221/Strata?style=flat&label=release&color=7d8590" alt="Niko1221/Strata release"></a> <a href="https://github.com/Niko1221/Strata"><img src="https://img.shields.io/github/license/Niko1221/Strata?style=flat&label=license&color=7d8590" alt="Niko1221/Strata license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
+Runs large mixture-of-experts models on consumer NVIDIA and AMD GPUs with OpenAI- and Anthropic-compatible APIs.
 
 #### <img src="https://github.com/theroyallab.png?size=200" width="14" height="14" style="vertical-align: middle;"> **[TabbyAPI](https://github.com/theroyallab/tabbyAPI)**<br>
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 56% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 1.5k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 274 (22 open, 252 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-04<br>
@@ -994,6 +1004,11 @@ Local semantic search over your text, images, documents, audio and video with Em
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 71% &nbsp; <img src="./assets/star-b3.svg" width="16" height="16" style="vertical-align: middle;"> 13.8k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 288 (47 open, 241 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-11-30<br>
 <a href="https://github.com/huggingface/speech-to-speech"><img src="https://img.shields.io/github/v/release/huggingface/speech-to-speech?style=flat&label=release&color=7d8590" alt="huggingface/speech-to-speech release"></a> <a href="https://github.com/huggingface/speech-to-speech"><img src="https://img.shields.io/github/license/huggingface/speech-to-speech?style=flat&label=license&color=7d8590" alt="huggingface/speech-to-speech license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/Audio-000000?style=flat" alt="Audio"> <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
 Modular realtime voice pipeline (VAD, STT, LLM, TTS) exposing an OpenAI Realtime-compatible WebSocket API.
+
+#### <img src="https://github.com/Niko1221.png?size=200" width="14" height="14" style="vertical-align: middle;"> **[Strata](https://github.com/Niko1221/Strata)**<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 86% &nbsp; <img src="./assets/star-b3.svg" width="16" height="16" style="vertical-align: middle;"> 56.7k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 4.5k (1.4k open, 3.0k closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-07<br>
+<a href="https://github.com/Niko1221/Strata"><img src="https://img.shields.io/github/v/release/Niko1221/Strata?style=flat&label=release&color=7d8590" alt="Niko1221/Strata release"></a> <a href="https://github.com/Niko1221/Strata"><img src="https://img.shields.io/github/license/Niko1221/Strata?style=flat&label=license&color=7d8590" alt="Niko1221/Strata license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
+Runs large mixture-of-experts models on consumer NVIDIA and AMD GPUs with OpenAI- and Anthropic-compatible APIs.
 
 #### <img src="https://www.google.com/s2/favicons?domain=huggingface.co&sz=128" width="14" height="14" style="vertical-align: middle;"> **[Text Embeddings Inference](https://github.com/huggingface/text-embeddings-inference)**<br>
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 64% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 5.2k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 471 (156 open, 315 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-02<br>

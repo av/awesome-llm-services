@@ -1111,5 +1111,19 @@
     "openIssues": 2,
     "totalIssues": 55,
     "updated_at": "2026-12-03T06:17:38.707Z"
+  },
+  "antirez/ds4": {
+    "stars": 24544,
+    "lastCommit": "2026-12-07",
+    "openIssues": 330,
+    "totalIssues": 482,
+    "updated_at": "2026-12-08T06:13:00.257Z"
+  },
+  "Niko1221/Strata": {
+    "stars": 56664,
+    "lastCommit": "2026-12-07",
+    "openIssues": 1437,
+    "totalIssues": 4474,
+    "updated_at": "2026-12-08T06:13:00.332Z"
   }
 }
