@@ -1058,59 +1058,59 @@
   },
   "CorvinLabs/CorvinOS": {
     "stars": 26,
-    "lastCommit": "2026-11-29",
+    "lastCommit": "2026-12-10",
     "openIssues": 0,
     "totalIssues": 1,
-    "updated_at": "2026-12-03T06:17:38.508Z"
+    "updated_at": "2026-12-11T06:15:11.344Z"
   },
   "defilantech/LLMKube": {
-    "stars": 275,
-    "lastCommit": "2026-12-01",
-    "openIssues": 78,
-    "totalIssues": 1034,
-    "updated_at": "2026-12-03T06:17:38.761Z"
+    "stars": 283,
+    "lastCommit": "2026-12-10",
+    "openIssues": 74,
+    "totalIssues": 1043,
+    "updated_at": "2026-12-11T06:15:11.374Z"
   },
   "theguysudo/ENZO": {
-    "stars": 125,
-    "lastCommit": "2026-12-02",
+    "stars": 126,
+    "lastCommit": "2026-12-10",
     "openIssues": 5,
     "totalIssues": 7,
-    "updated_at": "2026-12-03T06:17:38.595Z"
+    "updated_at": "2026-12-11T06:15:11.340Z"
   },
   "sandialabs/atlas-ui-3": {
     "stars": 50,
-    "lastCommit": "2026-12-02",
-    "openIssues": 34,
-    "totalIssues": 427,
-    "updated_at": "2026-12-03T06:17:38.559Z"
+    "lastCommit": "2026-12-11",
+    "openIssues": 36,
+    "totalIssues": 437,
+    "updated_at": "2026-12-11T06:15:11.333Z"
   },
   "the-open-agent/openagent": {
-    "stars": 5766,
-    "lastCommit": "2026-12-02",
+    "stars": 5786,
+    "lastCommit": "2026-12-09",
     "openIssues": 47,
     "totalIssues": 762,
-    "updated_at": "2026-12-03T06:17:38.530Z"
+    "updated_at": "2026-12-11T06:15:11.343Z"
   },
   "pberlizov/vimin-public": {
     "stars": 0,
     "lastCommit": "2026-07-05",
     "openIssues": 0,
     "totalIssues": 0,
-    "updated_at": "2026-12-03T06:17:38.593Z"
+    "updated_at": "2026-12-11T06:15:11.363Z"
   },
   "matthewdcage/llm-swarm-router": {
-    "stars": 28,
-    "lastCommit": "2026-11-10",
+    "stars": 29,
+    "lastCommit": "2026-12-11",
     "openIssues": 61,
     "totalIssues": 64,
-    "updated_at": "2026-12-03T06:17:38.504Z"
+    "updated_at": "2026-12-11T06:15:11.325Z"
   },
   "Inebrio/Routerly": {
     "stars": 111,
     "lastCommit": "2026-11-30",
     "openIssues": 2,
     "totalIssues": 55,
-    "updated_at": "2026-12-03T06:17:38.707Z"
+    "updated_at": "2026-12-11T06:15:11.315Z"
   },
   "antirez/ds4": {
     "stars": 24544,
