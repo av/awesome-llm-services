@@ -1,150 +1,150 @@
 {
   "sigoden/aichat": {
-    "stars": 10637,
+    "stars": 10657,
     "lastCommit": "2026-02-23",
-    "openIssues": 57,
-    "totalIssues": 670,
-    "updated_at": "2026-12-06T06:11:44.176Z"
+    "openIssues": 58,
+    "totalIssues": 671,
+    "updated_at": "2026-12-13T06:14:05.295Z"
   },
   "paul-gauthier/aider": {
-    "stars": 50374,
+    "stars": 50458,
     "lastCommit": "2026-05-22",
-    "openIssues": 1430,
-    "totalIssues": 4635,
-    "updated_at": "2026-12-06T06:11:44.345Z"
+    "openIssues": 1441,
+    "totalIssues": 4653,
+    "updated_at": "2026-12-13T06:14:05.328Z"
   },
   "lyogavin/airllm": {
-    "stars": 43973,
-    "lastCommit": "2026-12-05",
-    "openIssues": 111,
-    "totalIssues": 268,
-    "updated_at": "2026-12-06T06:11:44.244Z"
+    "stars": 44245,
+    "lastCommit": "2026-12-12",
+    "openIssues": 112,
+    "totalIssues": 269,
+    "updated_at": "2026-12-13T06:14:05.226Z"
   },
   "PygmalionAI/aphrodite-engine": {
-    "stars": 1918,
+    "stars": 1920,
     "lastCommit": "2026-11-22",
-    "openIssues": 29,
-    "totalIssues": 253,
-    "updated_at": "2026-12-06T06:11:44.279Z"
+    "openIssues": 31,
+    "totalIssues": 255,
+    "updated_at": "2026-12-13T06:14:05.396Z"
   },
   "Significant-Gravitas/AutoGPT": {
-    "stars": 188300,
-    "lastCommit": "2026-12-02",
-    "openIssues": 320,
-    "totalIssues": 4536,
-    "updated_at": "2026-12-06T06:11:44.187Z"
+    "stars": 188479,
+    "lastCommit": "2026-12-11",
+    "openIssues": 310,
+    "totalIssues": 4551,
+    "updated_at": "2026-12-13T06:14:05.232Z"
   },
   "av/harbor": {
-    "stars": 3292,
-    "lastCommit": "2026-11-11",
+    "stars": 3298,
+    "lastCommit": "2026-12-07",
     "openIssues": 4,
     "totalIssues": 198,
-    "updated_at": "2026-12-06T06:11:44.309Z"
+    "updated_at": "2026-12-13T06:14:05.264Z"
   },
   "bionic-gpt/bionic-gpt": {
-    "stars": 2412,
+    "stars": 2417,
     "lastCommit": "2026-11-17",
     "openIssues": 1,
     "totalIssues": 413,
-    "updated_at": "2026-12-06T06:11:44.335Z"
+    "updated_at": "2026-12-13T06:14:05.382Z"
   },
   "browser-use/web-ui": {
-    "stars": 16678,
+    "stars": 16694,
     "lastCommit": "2026-11-30",
     "openIssues": 271,
-    "totalIssues": 446,
-    "updated_at": "2026-12-06T06:11:44.191Z"
+    "totalIssues": 447,
+    "updated_at": "2026-12-13T06:14:05.288Z"
   },
   "huggingface/chat-ui": {
-    "stars": 11070,
-    "lastCommit": "2026-12-04",
-    "openIssues": 212,
-    "totalIssues": 773,
-    "updated_at": "2026-12-06T06:11:44.508Z"
+    "stars": 11075,
+    "lastCommit": "2026-12-10",
+    "openIssues": 213,
+    "totalIssues": 774,
+    "updated_at": "2026-12-13T06:14:05.496Z"
   },
   "pgibler/cmdh": {
-    "stars": 136,
+    "stars": 137,
     "lastCommit": "2026-02-25",
     "openIssues": 9,
     "totalIssues": 16,
-    "updated_at": "2026-12-06T06:11:44.612Z"
+    "updated_at": "2026-12-13T06:14:05.466Z"
   },
   "comfyanonymous/ComfyUI": {
-    "stars": 150140,
-    "lastCommit": "2026-12-06",
-    "openIssues": 4582,
-    "totalIssues": 9876,
-    "updated_at": "2026-12-06T06:11:44.496Z"
+    "stars": 151098,
+    "lastCommit": "2026-12-13",
+    "openIssues": 4611,
+    "totalIssues": 9914,
+    "updated_at": "2026-12-13T06:14:05.520Z"
   },
   "danielmiessler/fabric": {
-    "stars": 44863,
-    "lastCommit": "2026-12-06",
-    "openIssues": 12,
-    "totalIssues": 878,
-    "updated_at": "2026-12-06T06:11:44.588Z"
+    "stars": 44915,
+    "lastCommit": "2026-12-12",
+    "openIssues": 13,
+    "totalIssues": 881,
+    "updated_at": "2026-12-13T06:14:05.487Z"
   },
   "fmaclen/hollama": {
-    "stars": 1206,
-    "lastCommit": "2026-11-20",
+    "stars": 1210,
+    "lastCommit": "2026-12-07",
     "openIssues": 57,
     "totalIssues": 209,
-    "updated_at": "2026-12-06T06:11:44.530Z"
+    "updated_at": "2026-12-13T06:14:05.604Z"
   },
   "jupyterlab/jupyterlab": {
-    "stars": 15440,
-    "lastCommit": "2026-12-05",
-    "openIssues": 2318,
-    "totalIssues": 9449,
-    "updated_at": "2026-12-06T06:11:44.589Z"
+    "stars": 15452,
+    "lastCommit": "2026-12-12",
+    "openIssues": 2306,
+    "totalIssues": 9457,
+    "updated_at": "2026-12-13T06:14:05.567Z"
   },
   "kvcache-ai/ktransformers": {
-    "stars": 19735,
-    "lastCommit": "2026-11-26",
-    "openIssues": 475,
-    "totalIssues": 1324,
-    "updated_at": "2026-12-06T06:11:44.660Z"
+    "stars": 19773,
+    "lastCommit": "2026-12-10",
+    "openIssues": 481,
+    "totalIssues": 1332,
+    "updated_at": "2026-12-13T06:14:05.596Z"
   },
   "langfuse/langfuse": {
-    "stars": 38259,
-    "lastCommit": "2026-12-04",
-    "openIssues": 365,
-    "totalIssues": 3377,
-    "updated_at": "2026-12-06T06:11:44.718Z"
+    "stars": 38531,
+    "lastCommit": "2026-12-12",
+    "openIssues": 380,
+    "totalIssues": 3407,
+    "updated_at": "2026-12-13T06:14:05.620Z"
   },
   "danny-avila/LibreChat": {
-    "stars": 47871,
-    "lastCommit": "2026-12-04",
-    "openIssues": 557,
-    "totalIssues": 5649,
-    "updated_at": "2026-12-06T06:11:44.759Z"
+    "stars": 48147,
+    "lastCommit": "2026-12-12",
+    "openIssues": 566,
+    "totalIssues": 5708,
+    "updated_at": "2026-12-13T06:14:05.667Z"
   },
   "EleutherAI/lm-evaluation-harness": {
-    "stars": 14601,
-    "lastCommit": "2026-09-14",
-    "openIssues": 699,
-    "totalIssues": 1824,
-    "updated_at": "2026-12-06T06:11:44.847Z"
+    "stars": 14659,
+    "lastCommit": "2026-12-09",
+    "openIssues": 710,
+    "totalIssues": 1841,
+    "updated_at": "2026-12-13T06:14:05.795Z"
   },
   "ggerganov/llama.cpp": {
-    "stars": 137725,
-    "lastCommit": "2026-12-06",
-    "openIssues": 748,
-    "totalIssues": 11256,
-    "updated_at": "2026-12-06T06:11:44.825Z"
+    "stars": 139028,
+    "lastCommit": "2026-12-13",
+    "openIssues": 811,
+    "totalIssues": 11421,
+    "updated_at": "2026-12-13T06:14:05.700Z"
   },
   "lobehub/lobe-chat": {
-    "stars": 86457,
-    "lastCommit": "2026-12-06",
-    "openIssues": 476,
-    "totalIssues": 6753,
-    "updated_at": "2026-12-06T06:11:44.909Z"
+    "stars": 86630,
+    "lastCommit": "2026-12-13",
+    "openIssues": 477,
+    "totalIssues": 6778,
+    "updated_at": "2026-12-13T06:14:05.802Z"
   },
   "EricLBuehler/mistral.rs": {
-    "stars": 7903,
+    "stars": 7932,
     "lastCommit": "2026-12-04",
-    "openIssues": 261,
-    "totalIssues": 757,
-    "updated_at": "2026-12-06T06:11:44.890Z"
+    "openIssues": 262,
+    "totalIssues": 758,
+    "updated_at": "2026-12-13T06:14:05.820Z"
   },
   "zenoverflow/omnichain": {
     "stars": 357,
@@ -154,25 +154,25 @@
     "updated_at": "2026-11-06T06:13:26.757Z"
   },
   "ollama/ollama": {
-    "stars": 189289,
-    "lastCommit": "2026-12-04",
-    "openIssues": 2736,
-    "totalIssues": 11775,
-    "updated_at": "2026-12-06T06:11:44.965Z"
+    "stars": 190028,
+    "lastCommit": "2026-12-13",
+    "openIssues": 2769,
+    "totalIssues": 11832,
+    "updated_at": "2026-12-13T06:14:05.880Z"
   },
   "OpenInterpreter/open-interpreter": {
-    "stars": 69025,
-    "lastCommit": "2026-12-06",
-    "openIssues": 28,
-    "totalIssues": 1135,
-    "updated_at": "2026-12-06T06:11:45.083Z"
+    "stars": 69065,
+    "lastCommit": "2026-12-13",
+    "openIssues": 30,
+    "totalIssues": 1137,
+    "updated_at": "2026-12-13T06:14:05.965Z"
   },
   "All-Hands-AI/OpenHands": {
-    "stars": 94972,
-    "lastCommit": "2026-12-06",
-    "openIssues": 685,
-    "totalIssues": 5803,
-    "updated_at": "2026-12-06T06:11:44.980Z"
+    "stars": 95446,
+    "lastCommit": "2026-12-12",
+    "openIssues": 700,
+    "totalIssues": 5898,
+    "updated_at": "2026-12-13T06:14:05.897Z"
   },
   "huggingface/parler-tts": {
     "stars": 5598,
@@ -182,11 +182,11 @@
     "updated_at": "2026-11-06T06:13:26.955Z"
   },
   "paulrobello/parllama": {
-    "stars": 500,
+    "stars": 501,
     "lastCommit": "2026-10-16",
     "openIssues": 0,
     "totalIssues": 40,
-    "updated_at": "2026-12-06T06:11:45.254Z"
+    "updated_at": "2026-12-13T06:14:05.982Z"
   },
   "ItzCrazyKns/Perplexica": {
     "stars": 34399,
@@ -203,32 +203,32 @@
     "updated_at": "2026-11-06T06:13:26.916Z"
   },
   "searxng/searxng": {
-    "stars": 40222,
-    "lastCommit": "2026-12-04",
-    "openIssues": 184,
+    "stars": 40477,
+    "lastCommit": "2026-12-12",
+    "openIssues": 179,
     "totalIssues": 1708,
-    "updated_at": "2026-12-06T06:11:45.083Z"
+    "updated_at": "2026-12-13T06:14:05.994Z"
   },
   "sgl-project/sglang": {
-    "stars": 39452,
-    "lastCommit": "2026-12-06",
-    "openIssues": 1070,
-    "totalIssues": 8867,
-    "updated_at": "2026-12-06T06:11:45.152Z"
+    "stars": 39776,
+    "lastCommit": "2026-12-13",
+    "openIssues": 1140,
+    "totalIssues": 9075,
+    "updated_at": "2026-12-13T06:14:06.000Z"
   },
   "fedirz/faster-whisper-server": {
-    "stars": 3801,
+    "stars": 3814,
     "lastCommit": "2026-04-18",
     "openIssues": 110,
     "totalIssues": 334,
-    "updated_at": "2026-12-06T06:11:45.312Z"
+    "updated_at": "2026-12-13T06:14:06.019Z"
   },
   "theroyallab/tabbyAPI": {
-    "stars": 1546,
-    "lastCommit": "2026-12-04",
-    "openIssues": 22,
+    "stars": 1562,
+    "lastCommit": "2026-12-13",
+    "openIssues": 21,
     "totalIssues": 274,
-    "updated_at": "2026-12-06T06:11:45.239Z"
+    "updated_at": "2026-12-13T06:14:06.086Z"
   },
   "zou-group/textgrad": {
     "stars": 3786,
@@ -256,14 +256,14 @@
     "lastCommit": "2026-06-05",
     "openIssues": 2,
     "totalIssues": 33,
-    "updated_at": "2026-12-06T06:11:45.301Z"
+    "updated_at": "2026-12-13T06:14:06.096Z"
   },
   "vllm-project/vllm": {
-    "stars": 98283,
-    "lastCommit": "2026-12-06",
-    "openIssues": 3164,
-    "totalIssues": 20547,
-    "updated_at": "2026-12-06T06:11:45.505Z"
+    "stars": 98754,
+    "lastCommit": "2026-12-13",
+    "openIssues": 3244,
+    "totalIssues": 20848,
+    "updated_at": "2026-12-13T06:14:06.126Z"
   },
   "yamalight/litlytics": {
     "stars": 102,
@@ -273,74 +273,74 @@
     "updated_at": "2026-11-06T06:13:27.443Z"
   },
   "Mintplex-Labs/anything-llm": {
-    "stars": 68947,
-    "lastCommit": "2026-12-06",
-    "openIssues": 323,
-    "totalIssues": 4341,
-    "updated_at": "2026-12-06T06:11:45.640Z"
+    "stars": 69160,
+    "lastCommit": "2026-12-11",
+    "openIssues": 301,
+    "totalIssues": 4420,
+    "updated_at": "2026-12-13T06:14:06.208Z"
   },
   "NexaAI/nexa-sdk": {
-    "stars": 8586,
-    "lastCommit": "2026-12-03",
-    "openIssues": 71,
-    "totalIssues": 434,
-    "updated_at": "2026-12-06T06:11:45.382Z"
+    "stars": 8608,
+    "lastCommit": "2026-12-12",
+    "openIssues": 65,
+    "totalIssues": 440,
+    "updated_at": "2026-12-13T06:14:06.280Z"
   },
   "yamadashy/repopack": {
-    "stars": 29641,
-    "lastCommit": "2026-12-06",
-    "openIssues": 126,
-    "totalIssues": 297,
-    "updated_at": "2026-12-06T06:11:45.580Z"
+    "stars": 29865,
+    "lastCommit": "2026-12-13",
+    "openIssues": 128,
+    "totalIssues": 299,
+    "updated_at": "2026-12-13T06:14:06.250Z"
   },
   "stackblitz-labs/bolt.diy": {
-    "stars": 20182,
+    "stars": 20215,
     "lastCommit": "2026-12-04",
     "openIssues": 1,
     "totalIssues": 982,
-    "updated_at": "2026-12-06T06:11:45.528Z"
+    "updated_at": "2026-12-13T06:14:06.271Z"
   },
   "zmh-program/chatnio": {
     "stars": 9344,
     "lastCommit": "2026-03-12",
     "openIssues": 34,
     "totalIssues": 317,
-    "updated_at": "2026-12-06T06:11:45.631Z"
+    "updated_at": "2026-12-13T06:14:06.325Z"
   },
   "qdrant/qdrant": {
-    "stars": 35900,
-    "lastCommit": "2026-12-01",
-    "openIssues": 526,
-    "totalIssues": 2217,
-    "updated_at": "2026-12-06T06:11:45.671Z"
+    "stars": 36014,
+    "lastCommit": "2026-12-07",
+    "openIssues": 533,
+    "totalIssues": 2227,
+    "updated_at": "2026-12-13T06:14:06.302Z"
   },
   "grafana/k6": {
-    "stars": 32479,
-    "lastCommit": "2026-11-30",
-    "openIssues": 636,
-    "totalIssues": 2724,
-    "updated_at": "2026-12-06T06:11:45.586Z"
+    "stars": 32535,
+    "lastCommit": "2026-12-12",
+    "openIssues": 627,
+    "totalIssues": 2727,
+    "updated_at": "2026-12-13T06:14:06.314Z"
   },
   "promptfoo/promptfoo": {
-    "stars": 28045,
-    "lastCommit": "2026-12-05",
-    "openIssues": 199,
-    "totalIssues": 1411,
-    "updated_at": "2026-12-06T06:11:45.612Z"
+    "stars": 28303,
+    "lastCommit": "2026-12-13",
+    "openIssues": 178,
+    "totalIssues": 1430,
+    "updated_at": "2026-12-13T06:14:07.032Z"
   },
   "linuxserver/docker-webtop": {
-    "stars": 4538,
-    "lastCommit": "2026-12-05",
+    "stars": 4540,
+    "lastCommit": "2026-12-08",
     "openIssues": 2,
     "totalIssues": 172,
-    "updated_at": "2026-12-06T06:11:45.701Z"
+    "updated_at": "2026-12-13T06:14:06.502Z"
   },
   "microsoft/OmniParser": {
-    "stars": 25672,
+    "stars": 25682,
     "lastCommit": "2026-11-25",
     "openIssues": 175,
     "totalIssues": 245,
-    "updated_at": "2026-12-06T06:11:45.769Z"
+    "updated_at": "2026-12-13T06:14:06.481Z"
   },
   "FlowiseAI/Flowise": {
     "stars": 55556,
@@ -350,123 +350,123 @@
     "updated_at": "2026-11-06T06:13:28.022Z"
   },
   "langflow-ai/langflow": {
-    "stars": 157117,
-    "lastCommit": "2026-12-06",
-    "openIssues": 217,
-    "totalIssues": 3654,
-    "updated_at": "2026-12-06T06:11:45.770Z"
+    "stars": 157245,
+    "lastCommit": "2026-12-11",
+    "openIssues": 223,
+    "totalIssues": 3672,
+    "updated_at": "2026-12-13T06:14:06.515Z"
   },
   "codelion/optillm": {
-    "stars": 4350,
+    "stars": 4352,
     "lastCommit": "2026-12-05",
     "openIssues": 14,
     "totalIssues": 104,
-    "updated_at": "2026-12-06T06:11:45.761Z"
+    "updated_at": "2026-12-13T06:14:06.560Z"
   },
   "LostRuins/koboldcpp": {
-    "stars": 12456,
-    "lastCommit": "2026-12-05",
-    "openIssues": 543,
-    "totalIssues": 1661,
-    "updated_at": "2026-12-06T06:11:45.869Z"
+    "stars": 12524,
+    "lastCommit": "2026-12-06",
+    "openIssues": 549,
+    "totalIssues": 1669,
+    "updated_at": "2026-12-13T06:14:06.519Z"
   },
   "miurla/morphic": {
-    "stars": 9399,
-    "lastCommit": "2026-12-05",
-    "openIssues": 52,
-    "totalIssues": 306,
-    "updated_at": "2026-12-06T06:11:45.890Z"
+    "stars": 9415,
+    "lastCommit": "2026-12-11",
+    "openIssues": 53,
+    "totalIssues": 307,
+    "updated_at": "2026-12-13T06:14:06.536Z"
   },
   "sqlchat/sqlchat": {
-    "stars": 5855,
+    "stars": 5856,
     "lastCommit": "2026-10-21",
     "openIssues": 24,
     "totalIssues": 86,
-    "updated_at": "2026-12-06T06:11:45.855Z"
+    "updated_at": "2026-12-13T06:14:06.529Z"
   },
   "lmg-anon/mikupad": {
     "stars": 760,
     "lastCommit": "2025-12-27",
     "openIssues": 18,
     "totalIssues": 67,
-    "updated_at": "2026-12-06T06:11:46.212Z"
+    "updated_at": "2026-12-13T06:14:06.569Z"
   },
   "ErikBjare/gptme": {
-    "stars": 4505,
-    "lastCommit": "2026-12-06",
-    "openIssues": 37,
-    "totalIssues": 991,
-    "updated_at": "2026-12-06T06:11:45.876Z"
+    "stars": 4510,
+    "lastCommit": "2026-12-13",
+    "openIssues": 107,
+    "totalIssues": 1176,
+    "updated_at": "2026-12-13T06:14:06.600Z"
   },
   "traefik/traefik": {
-    "stars": 65997,
-    "lastCommit": "2026-12-04",
-    "openIssues": 696,
-    "totalIssues": 6991,
-    "updated_at": "2026-12-06T06:11:45.960Z"
+    "stars": 66030,
+    "lastCommit": "2026-12-10",
+    "openIssues": 708,
+    "totalIssues": 7004,
+    "updated_at": "2026-12-13T06:14:06.681Z"
   },
   "enjalot/latent-scope": {
-    "stars": 801,
+    "stars": 802,
     "lastCommit": "2026-07-12",
     "openIssues": 18,
     "totalIssues": 80,
-    "updated_at": "2026-12-06T06:11:46.227Z"
+    "updated_at": "2026-12-13T06:14:06.726Z"
   },
   "ggozad/oterm": {
-    "stars": 2450,
+    "stars": 2449,
     "lastCommit": "2026-11-06",
     "openIssues": 3,
     "totalIssues": 159,
-    "updated_at": "2026-12-06T06:11:46.021Z"
+    "updated_at": "2026-12-13T06:14:06.730Z"
   },
   "superlinear-ai/raglite": {
-    "stars": 1217,
+    "stars": 1219,
     "lastCommit": "2026-10-16",
-    "openIssues": 13,
-    "totalIssues": 43,
-    "updated_at": "2026-12-06T06:11:46.381Z"
+    "openIssues": 14,
+    "totalIssues": 44,
+    "updated_at": "2026-12-13T06:14:06.736Z"
   },
   "mostlygeek/llama-swap": {
-    "stars": 6401,
-    "lastCommit": "2026-12-05",
+    "stars": 6470,
+    "lastCommit": "2026-12-13",
     "openIssues": 69,
-    "totalIssues": 632,
-    "updated_at": "2026-12-06T06:11:46.136Z"
+    "totalIssues": 640,
+    "updated_at": "2026-12-13T06:14:06.778Z"
   },
   "LibreTranslate/LibreTranslate": {
-    "stars": 17925,
-    "lastCommit": "2026-12-01",
+    "stars": 17972,
+    "lastCommit": "2026-12-11",
     "openIssues": 137,
-    "totalIssues": 619,
-    "updated_at": "2026-12-06T06:11:46.275Z"
+    "totalIssues": 620,
+    "updated_at": "2026-12-13T06:14:06.808Z"
   },
   "open-webui/mcpo": {
-    "stars": 4439,
+    "stars": 4445,
     "lastCommit": "2026-11-29",
     "openIssues": 8,
     "totalIssues": 139,
-    "updated_at": "2026-12-06T06:11:46.204Z"
+    "updated_at": "2026-12-13T06:14:06.804Z"
   },
   "metatool-ai/metatool-app": {
-    "stars": 2759,
+    "stars": 2760,
     "lastCommit": "2026-11-12",
     "openIssues": 106,
     "totalIssues": 215,
-    "updated_at": "2026-12-06T06:11:46.212Z"
+    "updated_at": "2026-12-13T06:14:06.831Z"
   },
   "supercorp-ai/supergateway": {
-    "stars": 3006,
-    "lastCommit": "2026-12-06",
-    "openIssues": 5,
-    "totalIssues": 104,
-    "updated_at": "2026-12-06T06:11:46.299Z"
+    "stars": 3057,
+    "lastCommit": "2026-12-13",
+    "openIssues": 6,
+    "totalIssues": 105,
+    "updated_at": "2026-12-13T06:14:06.827Z"
   },
   "LearningCircuit/local-deep-research": {
-    "stars": 9741,
-    "lastCommit": "2026-12-05",
-    "openIssues": 1630,
-    "totalIssues": 2801,
-    "updated_at": "2026-12-06T06:11:46.278Z"
+    "stars": 9783,
+    "lastCommit": "2026-12-13",
+    "openIssues": 1632,
+    "totalIssues": 2956,
+    "updated_at": "2026-12-13T06:14:06.945Z"
   },
   "go-skynet/LocalAI": {
     "stars": 46271,
@@ -476,11 +476,11 @@
     "updated_at": "2026-05-15T09:44:09.042Z"
   },
   "frdel/agent-zero": {
-    "stars": 20065,
+    "stars": 20110,
     "lastCommit": "2026-11-20",
-    "openIssues": 67,
-    "totalIssues": 912,
-    "updated_at": "2026-12-06T06:11:46.395Z"
+    "openIssues": 21,
+    "totalIssues": 915,
+    "updated_at": "2026-12-13T06:14:06.973Z"
   },
   "airweave-ai/airweave": {
     "stars": 6545,
@@ -497,116 +497,116 @@
     "updated_at": "2026-05-15T09:44:09.184Z"
   },
   "unslothai/unsloth": {
-    "stars": 81311,
-    "lastCommit": "2026-12-06",
-    "openIssues": 326,
-    "totalIssues": 5546,
-    "updated_at": "2026-12-06T06:11:46.573Z"
+    "stars": 83718,
+    "lastCommit": "2026-12-13",
+    "openIssues": 387,
+    "totalIssues": 5687,
+    "updated_at": "2026-12-13T06:14:07.001Z"
   },
   "docling-project/docling": {
-    "stars": 71502,
-    "lastCommit": "2026-12-04",
-    "openIssues": 826,
-    "totalIssues": 2529,
-    "updated_at": "2026-12-06T06:11:46.466Z"
+    "stars": 71900,
+    "lastCommit": "2026-12-12",
+    "openIssues": 849,
+    "totalIssues": 2576,
+    "updated_at": "2026-12-13T06:14:06.996Z"
   },
   "windmill-labs/windmill": {
-    "stars": 19000,
-    "lastCommit": "2026-12-05",
-    "openIssues": 581,
-    "totalIssues": 1703,
-    "updated_at": "2026-12-06T06:11:46.448Z"
+    "stars": 19081,
+    "lastCommit": "2026-12-12",
+    "openIssues": 578,
+    "totalIssues": 1706,
+    "updated_at": "2026-12-13T06:14:07.027Z"
   },
   "presenton/presenton": {
-    "stars": 12175,
-    "lastCommit": "2026-12-03",
-    "openIssues": 20,
+    "stars": 12277,
+    "lastCommit": "2026-12-11",
+    "openIssues": 19,
     "totalIssues": 341,
-    "updated_at": "2026-12-06T06:11:46.524Z"
+    "updated_at": "2026-12-13T06:14:07.072Z"
   },
   "karakeep-app/karakeep": {
-    "stars": 31057,
+    "stars": 31213,
     "lastCommit": "2026-12-06",
-    "openIssues": 608,
-    "totalIssues": 1857,
-    "updated_at": "2026-12-06T06:11:46.665Z"
+    "openIssues": 620,
+    "totalIssues": 1869,
+    "updated_at": "2026-12-13T06:14:07.102Z"
   },
   "netdata/netdata": {
-    "stars": 81795,
-    "lastCommit": "2026-12-06",
-    "openIssues": 219,
-    "totalIssues": 8449,
-    "updated_at": "2026-12-06T06:11:46.600Z"
+    "stars": 81887,
+    "lastCommit": "2026-12-13",
+    "openIssues": 218,
+    "totalIssues": 8454,
+    "updated_at": "2026-12-13T06:14:07.164Z"
   },
   "srbhr/Resume-Matcher": {
-    "stars": 29516,
-    "lastCommit": "2026-11-16",
-    "openIssues": 23,
-    "totalIssues": 322,
-    "updated_at": "2026-12-06T06:11:46.633Z"
+    "stars": 29586,
+    "lastCommit": "2026-12-11",
+    "openIssues": 21,
+    "totalIssues": 323,
+    "updated_at": "2026-12-13T06:14:07.160Z"
   },
   "DayuanJiang/next-ai-draw-io": {
-    "stars": 37371,
-    "lastCommit": "2026-12-05",
-    "openIssues": 16,
-    "totalIssues": 358,
-    "updated_at": "2026-12-06T06:11:46.642Z"
+    "stars": 37525,
+    "lastCommit": "2026-12-11",
+    "openIssues": 18,
+    "totalIssues": 362,
+    "updated_at": "2026-12-13T06:14:07.178Z"
   },
   "mindsdb/mindsdb": {
-    "stars": 39914,
+    "stars": 39915,
     "lastCommit": "2026-10-23",
     "openIssues": 4,
     "totalIssues": 4437,
-    "updated_at": "2026-12-06T06:11:46.657Z"
+    "updated_at": "2026-12-13T06:14:07.241Z"
   },
   "simstudioai/sim": {
-    "stars": 30260,
-    "lastCommit": "2026-12-05",
-    "openIssues": 140,
-    "totalIssues": 544,
-    "updated_at": "2026-12-06T06:11:46.735Z"
+    "stars": 30312,
+    "lastCommit": "2026-12-10",
+    "openIssues": 144,
+    "totalIssues": 548,
+    "updated_at": "2026-12-13T06:14:07.194Z"
   },
   "onyx-dot-app/onyx": {
-    "stars": 33687,
-    "lastCommit": "2026-12-06",
-    "openIssues": 175,
-    "totalIssues": 1592,
-    "updated_at": "2026-12-06T06:11:46.702Z"
+    "stars": 33770,
+    "lastCommit": "2026-12-12",
+    "openIssues": 192,
+    "totalIssues": 1618,
+    "updated_at": "2026-12-13T06:14:07.222Z"
   },
   "open-webui/open-webui": {
-    "stars": 160337,
-    "lastCommit": "2026-11-25",
-    "openIssues": 259,
-    "totalIssues": 11756,
-    "updated_at": "2026-12-06T06:11:45.336Z"
+    "stars": 160926,
+    "lastCommit": "2026-12-07",
+    "openIssues": 220,
+    "totalIssues": 11980,
+    "updated_at": "2026-12-13T06:14:06.223Z"
   },
   "BerriAI/litellm": {
-    "stars": 64569,
-    "lastCommit": "2026-12-06",
-    "openIssues": 1425,
-    "totalIssues": 14595,
-    "updated_at": "2026-12-06T06:11:44.799Z"
+    "stars": 65012,
+    "lastCommit": "2026-12-13",
+    "openIssues": 1415,
+    "totalIssues": 14768,
+    "updated_at": "2026-12-13T06:14:05.687Z"
   },
   "cloudflare/cloudflared": {
-    "stars": 16938,
-    "lastCommit": "2026-12-04",
-    "openIssues": 518,
-    "totalIssues": 1388,
-    "updated_at": "2026-12-06T06:11:44.297Z"
+    "stars": 17055,
+    "lastCommit": "2026-12-11",
+    "openIssues": 525,
+    "totalIssues": 1397,
+    "updated_at": "2026-12-13T06:14:05.214Z"
   },
   "langgenius/dify": {
-    "stars": 162490,
-    "lastCommit": "2026-12-05",
-    "openIssues": 648,
-    "totalIssues": 20146,
-    "updated_at": "2026-12-06T06:11:44.503Z"
+    "stars": 162939,
+    "lastCommit": "2026-12-13",
+    "openIssues": 682,
+    "totalIssues": 20217,
+    "updated_at": "2026-12-13T06:14:05.457Z"
   },
   "n8n-io/n8n": {
-    "stars": 213225,
-    "lastCommit": "2026-12-06",
-    "openIssues": 317,
-    "totalIssues": 10912,
-    "updated_at": "2026-12-06T06:11:45.484Z"
+    "stars": 213989,
+    "lastCommit": "2026-12-13",
+    "openIssues": 318,
+    "totalIssues": 10974,
+    "updated_at": "2026-12-13T06:14:06.254Z"
   },
   "open-webui/pipelines": {
     "stars": 2449,
@@ -616,74 +616,74 @@
     "updated_at": "2026-11-06T06:13:27.551Z"
   },
   "lfnovo/open-notebook": {
-    "stars": 42514,
-    "lastCommit": "2026-12-01",
+    "stars": 42810,
+    "lastCommit": "2026-12-12",
     "openIssues": 112,
-    "totalIssues": 675,
-    "updated_at": "2026-12-06T06:11:46.901Z"
+    "totalIssues": 682,
+    "updated_at": "2026-12-13T06:14:07.254Z"
   },
   "Cinnamon/kotaemon": {
-    "stars": 25942,
+    "stars": 25966,
     "lastCommit": "2026-05-30",
-    "openIssues": 229,
-    "totalIssues": 487,
-    "updated_at": "2026-12-06T06:11:46.864Z"
+    "openIssues": 230,
+    "totalIssues": 488,
+    "updated_at": "2026-12-13T06:14:07.277Z"
   },
   "home-assistant/core": {
-    "stars": 92758,
-    "lastCommit": "2026-12-06",
-    "openIssues": 2806,
-    "totalIssues": 77348,
-    "updated_at": "2026-12-06T06:11:46.812Z"
+    "stars": 92830,
+    "lastCommit": "2026-12-13",
+    "openIssues": 2865,
+    "totalIssues": 77669,
+    "updated_at": "2026-12-13T06:14:07.380Z"
   },
   "IBM/mcp-context-forge": {
-    "stars": 4949,
-    "lastCommit": "2026-12-04",
-    "openIssues": 773,
-    "totalIssues": 3876,
-    "updated_at": "2026-12-06T06:11:46.882Z"
+    "stars": 4992,
+    "lastCommit": "2026-12-11",
+    "openIssues": 796,
+    "totalIssues": 3919,
+    "updated_at": "2026-12-13T06:14:07.448Z"
   },
   "AstrBotDevs/AstrBot": {
-    "stars": 48003,
-    "lastCommit": "2026-12-06",
-    "openIssues": 773,
-    "totalIssues": 6918,
-    "updated_at": "2026-12-06T06:11:46.968Z"
+    "stars": 48354,
+    "lastCommit": "2026-12-13",
+    "openIssues": 769,
+    "totalIssues": 6960,
+    "updated_at": "2026-12-13T06:14:07.444Z"
   },
   "bytedance/deer-flow": {
-    "stars": 86171,
-    "lastCommit": "2026-12-06",
-    "openIssues": 603,
-    "totalIssues": 2859,
-    "updated_at": "2026-12-06T06:11:46.896Z"
+    "stars": 86405,
+    "lastCommit": "2026-12-13",
+    "openIssues": 618,
+    "totalIssues": 2920,
+    "updated_at": "2026-12-13T06:14:07.394Z"
   },
   "activepieces/activepieces": {
-    "stars": 25913,
-    "lastCommit": "2026-12-05",
-    "openIssues": 517,
-    "totalIssues": 3410,
-    "updated_at": "2026-12-06T06:11:47.155Z"
+    "stars": 26051,
+    "lastCommit": "2026-12-12",
+    "openIssues": 518,
+    "totalIssues": 3426,
+    "updated_at": "2026-12-13T06:14:07.444Z"
   },
   "khoj-ai/khoj": {
-    "stars": 38366,
+    "stars": 38432,
     "lastCommit": "2026-08-02",
     "openIssues": 114,
     "totalIssues": 622,
-    "updated_at": "2026-12-06T06:11:46.936Z"
+    "updated_at": "2026-12-13T06:14:07.430Z"
   },
   "photoprism/photoprism": {
-    "stars": 40514,
-    "lastCommit": "2026-12-06",
-    "openIssues": 442,
-    "totalIssues": 2746,
-    "updated_at": "2026-12-06T06:11:46.929Z"
+    "stars": 40538,
+    "lastCommit": "2026-12-12",
+    "openIssues": 448,
+    "totalIssues": 2752,
+    "updated_at": "2026-12-13T06:14:07.404Z"
   },
   "anomalyco/opencode": {
-    "stars": 231282,
-    "lastCommit": "2026-12-06",
-    "openIssues": 2966,
-    "totalIssues": 35832,
-    "updated_at": "2026-12-06T06:11:47.088Z"
+    "stars": 232697,
+    "lastCommit": "2026-12-13",
+    "openIssues": 3053,
+    "totalIssues": 36542,
+    "updated_at": "2026-12-13T06:14:07.454Z"
   },
   "moltbot/moltbot": {
     "stars": 102165,
@@ -693,137 +693,137 @@
     "updated_at": "2026-01-29T20:15:40.603Z"
   },
   "InternLM/lmdeploy": {
-    "stars": 8168,
-    "lastCommit": "2026-12-03",
-    "openIssues": 558,
-    "totalIssues": 2293,
-    "updated_at": "2026-12-06T06:11:45.075Z"
+    "stars": 8176,
+    "lastCommit": "2026-12-11",
+    "openIssues": 578,
+    "totalIssues": 2313,
+    "updated_at": "2026-12-13T06:14:05.821Z"
   },
   "gitroomhq/postiz-app": {
-    "stars": 43146,
-    "lastCommit": "2026-12-04",
-    "openIssues": 152,
-    "totalIssues": 923,
-    "updated_at": "2026-12-06T06:11:47.117Z"
+    "stars": 43665,
+    "lastCommit": "2026-12-13",
+    "openIssues": 161,
+    "totalIssues": 941,
+    "updated_at": "2026-12-13T06:14:07.581Z"
   },
   "openclaw/openclaw": {
-    "stars": 395717,
-    "lastCommit": "2026-12-06",
-    "openIssues": 5754,
-    "totalIssues": 67763,
-    "updated_at": "2026-12-06T06:11:47.132Z"
+    "stars": 396082,
+    "lastCommit": "2026-12-13",
+    "openIssues": 6086,
+    "totalIssues": 69898,
+    "updated_at": "2026-12-13T06:14:07.549Z"
   },
   "HKUDS/nanobot": {
-    "stars": 50569,
-    "lastCommit": "2026-12-06",
-    "openIssues": 242,
-    "totalIssues": 1663,
-    "updated_at": "2026-12-06T06:11:47.144Z"
+    "stars": 50730,
+    "lastCommit": "2026-12-13",
+    "openIssues": 213,
+    "totalIssues": 1713,
+    "updated_at": "2026-12-13T06:14:07.497Z"
   },
   "open-webui/open-terminal": {
-    "stars": 3703,
-    "lastCommit": "2026-11-29",
-    "openIssues": 58,
-    "totalIssues": 158,
-    "updated_at": "2026-12-06T06:11:47.181Z"
+    "stars": 3733,
+    "lastCommit": "2026-12-11",
+    "openIssues": 63,
+    "totalIssues": 164,
+    "updated_at": "2026-12-13T06:14:07.612Z"
   },
   "topoteretes/cognee": {
-    "stars": 33860,
-    "lastCommit": "2026-12-04",
-    "openIssues": 775,
-    "totalIssues": 1805,
-    "updated_at": "2026-12-06T06:11:47.379Z"
+    "stars": 33978,
+    "lastCommit": "2026-12-10",
+    "openIssues": 198,
+    "totalIssues": 1811,
+    "updated_at": "2026-12-13T06:14:07.636Z"
   },
   "RightNow-AI/openfang": {
-    "stars": 18313,
+    "stars": 18304,
     "lastCommit": "2026-05-12",
     "openIssues": 79,
     "totalIssues": 741,
-    "updated_at": "2026-12-06T06:11:47.141Z"
+    "updated_at": "2026-12-13T06:14:07.657Z"
   },
   "NousResearch/hermes-agent": {
-    "stars": 268605,
-    "lastCommit": "2026-12-06",
-    "openIssues": 20137,
-    "totalIssues": 43575,
-    "updated_at": "2026-12-06T06:11:44.605Z"
+    "stars": 271230,
+    "lastCommit": "2026-12-13",
+    "openIssues": 20930,
+    "totalIssues": 44987,
+    "updated_at": "2026-12-13T06:14:05.627Z"
   },
   "SillyTavern/SillyTavern": {
-    "stars": 36440,
+    "stars": 36709,
     "lastCommit": "2026-11-19",
-    "openIssues": 359,
-    "totalIssues": 2752,
-    "updated_at": "2026-12-06T06:11:47.238Z"
+    "openIssues": 365,
+    "totalIssues": 2758,
+    "updated_at": "2026-12-13T06:14:07.702Z"
   },
   "GetSoloTech/solo-cli": {
     "stars": 302,
     "lastCommit": "2026-04-11",
     "openIssues": 7,
     "totalIssues": 13,
-    "updated_at": "2026-12-06T06:11:47.357Z"
+    "updated_at": "2026-12-13T06:14:07.706Z"
   },
   "robotmcp/ros-mcp-server": {
-    "stars": 1552,
+    "stars": 1560,
     "lastCommit": "2026-09-23",
     "openIssues": 18,
     "totalIssues": 103,
-    "updated_at": "2026-12-06T06:11:47.415Z"
+    "updated_at": "2026-12-13T06:14:07.715Z"
   },
   "henrygd/beszel": {
-    "stars": 27901,
-    "lastCommit": "2026-12-01",
-    "openIssues": 283,
-    "totalIssues": 1526,
-    "updated_at": "2026-12-06T06:11:47.446Z"
+    "stars": 28078,
+    "lastCommit": "2026-12-12",
+    "openIssues": 274,
+    "totalIssues": 1536,
+    "updated_at": "2026-12-13T06:14:07.721Z"
   },
   "bytebase/dbhub": {
-    "stars": 4072,
-    "lastCommit": "2026-12-02",
-    "openIssues": 10,
-    "totalIssues": 218,
-    "updated_at": "2026-12-06T06:11:47.364Z"
+    "stars": 4126,
+    "lastCommit": "2026-12-10",
+    "openIssues": 5,
+    "totalIssues": 224,
+    "updated_at": "2026-12-13T06:14:07.674Z"
   },
   "MODSetter/SurfSense": {
-    "stars": 17386,
+    "stars": 17487,
     "lastCommit": "2026-11-24",
-    "openIssues": 69,
-    "totalIssues": 626,
-    "updated_at": "2026-12-06T06:11:47.386Z"
+    "openIssues": 71,
+    "totalIssues": 634,
+    "updated_at": "2026-12-13T06:14:07.802Z"
   },
   "maximhq/bifrost": {
-    "stars": 10226,
-    "lastCommit": "2026-12-06",
-    "openIssues": 695,
-    "totalIssues": 1858,
-    "updated_at": "2026-12-06T06:11:47.500Z"
+    "stars": 10388,
+    "lastCommit": "2026-12-12",
+    "openIssues": 717,
+    "totalIssues": 1885,
+    "updated_at": "2026-12-13T06:14:07.789Z"
   },
   "av/facts": {
-    "stars": 208,
+    "stars": 210,
     "lastCommit": "2026-06-03",
     "openIssues": 0,
     "totalIssues": 0,
-    "updated_at": "2026-12-06T06:11:47.610Z"
+    "updated_at": "2026-12-13T06:14:08.159Z"
   },
   "av/mi": {
     "stars": 107,
     "lastCommit": "2026-11-11",
     "openIssues": 0,
     "totalIssues": 0,
-    "updated_at": "2026-12-06T06:11:47.607Z"
+    "updated_at": "2026-12-13T06:14:07.939Z"
   },
   "lemonade-sdk/lemonade": {
-    "stars": 6355,
-    "lastCommit": "2026-12-06",
-    "openIssues": 504,
-    "totalIssues": 1693,
-    "updated_at": "2026-12-06T06:11:47.502Z"
+    "stars": 6436,
+    "lastCommit": "2026-12-12",
+    "openIssues": 516,
+    "totalIssues": 1721,
+    "updated_at": "2026-12-13T06:14:07.964Z"
   },
   "junhoyeo/tokscale": {
-    "stars": 5954,
-    "lastCommit": "2026-12-02",
-    "openIssues": 74,
-    "totalIssues": 447,
-    "updated_at": "2026-12-06T06:11:47.405Z"
+    "stars": 5988,
+    "lastCommit": "2026-12-08",
+    "openIssues": 78,
+    "totalIssues": 455,
+    "updated_at": "2026-12-13T06:14:07.811Z"
   },
   "huggingface/ml-intern": {
     "stars": 10787,
@@ -837,77 +837,77 @@
     "lastCommit": "2026-12-05",
     "openIssues": 3,
     "totalIssues": 42,
-    "updated_at": "2026-12-06T06:11:47.714Z"
+    "updated_at": "2026-12-13T06:14:07.954Z"
   },
   "cactus-compute/needle": {
-    "stars": 14,
+    "stars": 15,
     "lastCommit": "2026-11-05",
     "openIssues": 0,
     "totalIssues": 0,
-    "updated_at": "2026-12-06T06:11:47.752Z"
+    "updated_at": "2026-12-13T06:14:07.937Z"
   },
   "jamiepine/voicebox": {
-    "stars": 61861,
-    "lastCommit": "2026-12-06",
-    "openIssues": 411,
-    "totalIssues": 797,
-    "updated_at": "2026-12-06T06:11:47.735Z"
+    "stars": 62726,
+    "lastCommit": "2026-12-13",
+    "openIssues": 414,
+    "totalIssues": 810,
+    "updated_at": "2026-12-13T06:14:08.018Z"
   },
   "nexu-io/open-design": {
-    "stars": 111201,
-    "lastCommit": "2026-12-03",
-    "openIssues": 586,
-    "totalIssues": 2434,
-    "updated_at": "2026-12-06T06:11:47.660Z"
+    "stars": 112084,
+    "lastCommit": "2026-12-10",
+    "openIssues": 583,
+    "totalIssues": 2450,
+    "updated_at": "2026-12-13T06:14:08.000Z"
   },
   "ikawrakow/ik_llama.cpp": {
-    "stars": 3475,
-    "lastCommit": "2026-12-06",
+    "stars": 3549,
+    "lastCommit": "2026-12-13",
     "openIssues": 68,
-    "totalIssues": 727,
-    "updated_at": "2026-12-06T06:11:44.835Z"
+    "totalIssues": 732,
+    "updated_at": "2026-12-13T06:14:05.768Z"
   },
   "ItzCrazyKns/Vane": {
-    "stars": 38416,
+    "stars": 38500,
     "lastCommit": "2026-12-01",
-    "openIssues": 248,
-    "totalIssues": 694,
-    "updated_at": "2026-12-06T06:11:45.056Z"
+    "openIssues": 250,
+    "totalIssues": 696,
+    "updated_at": "2026-12-13T06:14:05.926Z"
   },
   "speaches-ai/speaches": {
-    "stars": 3801,
+    "stars": 3814,
     "lastCommit": "2026-04-18",
     "openIssues": 110,
     "totalIssues": 334,
-    "updated_at": "2026-12-06T06:11:45.361Z"
+    "updated_at": "2026-12-13T06:14:06.072Z"
   },
   "modular/modular": {
-    "stars": 30257,
-    "lastCommit": "2026-12-04",
-    "openIssues": 999,
-    "totalIssues": 4398,
-    "updated_at": "2026-12-06T06:11:46.438Z"
+    "stars": 30285,
+    "lastCommit": "2026-12-12",
+    "openIssues": 1014,
+    "totalIssues": 4460,
+    "updated_at": "2026-12-13T06:14:06.983Z"
   },
   "mudler/LocalAI": {
-    "stars": 50718,
-    "lastCommit": "2026-12-06",
-    "openIssues": 84,
-    "totalIssues": 1740,
-    "updated_at": "2026-12-06T06:11:46.328Z"
+    "stars": 50842,
+    "lastCommit": "2026-12-13",
+    "openIssues": 96,
+    "totalIssues": 1757,
+    "updated_at": "2026-12-13T06:14:06.952Z"
   },
   "ml-explore/mlx-lm": {
-    "stars": 7855,
-    "lastCommit": "2026-12-01",
-    "openIssues": 188,
-    "totalIssues": 655,
-    "updated_at": "2026-12-06T06:11:47.564Z"
+    "stars": 7942,
+    "lastCommit": "2026-12-11",
+    "openIssues": 199,
+    "totalIssues": 666,
+    "updated_at": "2026-12-13T06:14:07.988Z"
   },
   "jundot/omlx": {
-    "stars": 24538,
-    "lastCommit": "2026-12-06",
-    "openIssues": 268,
-    "totalIssues": 2578,
-    "updated_at": "2026-12-06T06:11:47.685Z"
+    "stars": 25603,
+    "lastCommit": "2026-12-11",
+    "openIssues": 312,
+    "totalIssues": 2659,
+    "updated_at": "2026-12-13T06:14:07.926Z"
   },
   "daytonaio/daytona": {
     "stars": 71372,
@@ -931,53 +931,53 @@
     "updated_at": "2026-11-06T06:13:30.170Z"
   },
   "HKUDS/LightRAG": {
-    "stars": 41043,
-    "lastCommit": "2026-12-06",
-    "openIssues": 192,
-    "totalIssues": 1791,
-    "updated_at": "2026-12-06T06:11:47.827Z"
+    "stars": 41146,
+    "lastCommit": "2026-12-13",
+    "openIssues": 187,
+    "totalIssues": 1839,
+    "updated_at": "2026-12-13T06:14:08.212Z"
   },
   "linkwarden/linkwarden": {
-    "stars": 20626,
+    "stars": 20678,
     "lastCommit": "2026-12-04",
-    "openIssues": 280,
-    "totalIssues": 1132,
-    "updated_at": "2026-12-06T06:11:47.888Z"
+    "openIssues": 282,
+    "totalIssues": 1135,
+    "updated_at": "2026-12-13T06:14:08.215Z"
   },
   "huggingface/text-embeddings-inference": {
-    "stars": 5154,
+    "stars": 5168,
     "lastCommit": "2026-12-02",
-    "openIssues": 156,
-    "totalIssues": 471,
-    "updated_at": "2026-12-06T06:11:47.810Z"
+    "openIssues": 159,
+    "totalIssues": 474,
+    "updated_at": "2026-12-13T06:14:08.148Z"
   },
   "icereed/paperless-gpt": {
-    "stars": 2870,
+    "stars": 2892,
     "lastCommit": "2026-10-16",
-    "openIssues": 163,
-    "totalIssues": 351,
-    "updated_at": "2026-12-06T06:11:47.859Z"
+    "openIssues": 164,
+    "totalIssues": 352,
+    "updated_at": "2026-12-13T06:14:08.192Z"
   },
   "paperless-ngx/paperless-ngx": {
-    "stars": 49001,
-    "lastCommit": "2026-12-03",
-    "openIssues": 1,
-    "totalIssues": 2891,
-    "updated_at": "2026-12-06T06:11:47.843Z"
+    "stars": 49235,
+    "lastCommit": "2026-12-12",
+    "openIssues": 0,
+    "totalIssues": 2903,
+    "updated_at": "2026-12-13T06:14:08.207Z"
   },
   "datalab-to/chandra": {
-    "stars": 12801,
-    "lastCommit": "2026-12-04",
-    "openIssues": 1,
-    "totalIssues": 76,
-    "updated_at": "2026-12-06T06:11:47.948Z"
+    "stars": 12841,
+    "lastCommit": "2026-12-08",
+    "openIssues": 3,
+    "totalIssues": 78,
+    "updated_at": "2026-12-13T06:14:08.219Z"
   },
   "peonist-ai/halogen-flash-server": {
-    "stars": 1561,
-    "lastCommit": "2026-12-02",
-    "openIssues": 51,
-    "totalIssues": 298,
-    "updated_at": "2026-12-06T06:11:47.938Z"
+    "stars": 1627,
+    "lastCommit": "2026-12-13",
+    "openIssues": 55,
+    "totalIssues": 317,
+    "updated_at": "2026-12-13T06:14:08.383Z"
   },
   "PrismML-Eng/llama.cpp": {
     "stars": 1136,
@@ -1043,18 +1043,18 @@
     "updated_at": "2026-12-10T06:15:50.435Z"
   },
   "harbor-framework/harbor": {
-    "stars": 7774,
-    "lastCommit": "2026-12-05",
-    "openIssues": 440,
-    "totalIssues": 676,
-    "updated_at": "2026-12-06T06:11:48.165Z"
+    "stars": 7988,
+    "lastCommit": "2026-12-12",
+    "openIssues": 453,
+    "totalIssues": 695,
+    "updated_at": "2026-12-13T06:14:08.329Z"
   },
   "av/rummage": {
     "stars": 1,
     "lastCommit": "2026-11-14",
     "openIssues": 0,
     "totalIssues": 0,
-    "updated_at": "2026-12-06T06:11:48.066Z"
+    "updated_at": "2026-12-13T06:14:08.471Z"
   },
   "CorvinLabs/CorvinOS": {
     "stars": 26,
