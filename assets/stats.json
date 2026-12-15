@@ -1113,17 +1113,17 @@
     "updated_at": "2026-12-11T06:15:11.315Z"
   },
   "antirez/ds4": {
-    "stars": 24544,
-    "lastCommit": "2026-12-07",
-    "openIssues": 330,
-    "totalIssues": 482,
-    "updated_at": "2026-12-08T06:13:00.257Z"
+    "stars": 24603,
+    "lastCommit": "2026-12-14",
+    "openIssues": 332,
+    "totalIssues": 484,
+    "updated_at": "2026-12-15T06:15:33.149Z"
   },
   "Niko1221/Strata": {
-    "stars": 56664,
-    "lastCommit": "2026-12-07",
-    "openIssues": 1437,
-    "totalIssues": 4474,
-    "updated_at": "2026-12-08T06:13:00.332Z"
+    "stars": 63714,
+    "lastCommit": "2026-12-14",
+    "openIssues": 1561,
+    "totalIssues": 4969,
+    "updated_at": "2026-12-15T06:15:33.167Z"
   }
 }
