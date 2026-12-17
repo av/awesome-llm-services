@@ -918,10 +918,10 @@
   },
   "huggingface/speech-to-speech": {
     "stars": 13979,
-    "lastCommit": "2026-12-08",
-    "openIssues": 47,
-    "totalIssues": 293,
-    "updated_at": "2026-12-09T06:15:16.783Z"
+    "lastCommit": "2026-12-14",
+    "openIssues": 52,
+    "totalIssues": 300,
+    "updated_at": "2026-12-17T06:11:34.694Z"
   },
   "pluja/whishper": {
     "stars": 3101,
