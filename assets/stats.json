@@ -980,18 +980,18 @@
     "updated_at": "2026-12-13T06:14:08.383Z"
   },
   "PrismML-Eng/llama.cpp": {
-    "stars": 1136,
-    "lastCommit": "2026-12-08",
-    "openIssues": 58,
-    "totalIssues": 110,
-    "updated_at": "2026-12-10T06:15:49.857Z"
+    "stars": 1157,
+    "lastCommit": "2026-12-14",
+    "openIssues": 60,
+    "totalIssues": 112,
+    "updated_at": "2026-12-18T06:11:34.554Z"
   },
   "lobehub/lobehub": {
-    "stars": 86566,
-    "lastCommit": "2026-12-10",
-    "openIssues": 484,
-    "totalIssues": 6767,
-    "updated_at": "2026-12-10T06:15:49.815Z"
+    "stars": 86743,
+    "lastCommit": "2026-12-18",
+    "openIssues": 479,
+    "totalIssues": 6798,
+    "updated_at": "2026-12-18T06:11:34.503Z"
   },
   "SciPhi-AI/R2R": {
     "stars": 8083,
@@ -1001,46 +1001,46 @@
     "updated_at": "2026-11-11T06:12:30.066Z"
   },
   "infiniflow/ragflow": {
-    "stars": 95383,
-    "lastCommit": "2026-12-10",
-    "openIssues": 825,
-    "totalIssues": 8264,
-    "updated_at": "2026-12-10T06:15:50.030Z"
+    "stars": 95657,
+    "lastCommit": "2026-12-18",
+    "openIssues": 870,
+    "totalIssues": 8330,
+    "updated_at": "2026-12-18T06:11:34.733Z"
   },
   "caddyserver/caddy": {
-    "stars": 80161,
+    "stars": 80202,
     "lastCommit": "2026-12-02",
-    "openIssues": 232,
-    "totalIssues": 4772,
-    "updated_at": "2026-12-10T06:15:49.972Z"
+    "openIssues": 237,
+    "totalIssues": 4777,
+    "updated_at": "2026-12-18T06:11:34.660Z"
   },
   "microsoft/autogen": {
-    "stars": 61986,
+    "stars": 62007,
     "lastCommit": "2026-11-12",
-    "openIssues": 568,
-    "totalIssues": 3100,
-    "updated_at": "2026-12-10T06:15:50.440Z"
+    "openIssues": 567,
+    "totalIssues": 3099,
+    "updated_at": "2026-12-18T06:11:35.042Z"
   },
   "claraverse-space/ClaraVerse": {
-    "stars": 3901,
+    "stars": 3905,
     "lastCommit": "2026-08-03",
     "openIssues": 8,
     "totalIssues": 171,
-    "updated_at": "2026-12-10T06:15:50.414Z"
+    "updated_at": "2026-12-18T06:11:35.054Z"
   },
   "QwenLM/qwen-code": {
-    "stars": 31251,
-    "lastCommit": "2026-12-10",
-    "openIssues": 2026,
-    "totalIssues": 7596,
-    "updated_at": "2026-12-10T06:15:50.452Z"
+    "stars": 31450,
+    "lastCommit": "2026-12-18",
+    "openIssues": 1977,
+    "totalIssues": 7846,
+    "updated_at": "2026-12-18T06:11:35.204Z"
   },
   "latitude-dev/latitude-llm": {
-    "stars": 4768,
-    "lastCommit": "2026-12-07",
-    "openIssues": 3,
-    "totalIssues": 710,
-    "updated_at": "2026-12-10T06:15:50.435Z"
+    "stars": 4773,
+    "lastCommit": "2026-12-16",
+    "openIssues": 4,
+    "totalIssues": 711,
+    "updated_at": "2026-12-18T06:11:35.099Z"
   },
   "harbor-framework/harbor": {
     "stars": 7988,
