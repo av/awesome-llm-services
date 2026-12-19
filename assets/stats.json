@@ -1057,60 +1057,60 @@
     "updated_at": "2026-12-13T06:14:08.471Z"
   },
   "CorvinLabs/CorvinOS": {
-    "stars": 26,
-    "lastCommit": "2026-12-10",
+    "stars": 27,
+    "lastCommit": "2026-12-19",
     "openIssues": 0,
     "totalIssues": 1,
-    "updated_at": "2026-12-11T06:15:11.344Z"
+    "updated_at": "2026-12-19T06:10:12.336Z"
   },
   "defilantech/LLMKube": {
-    "stars": 283,
-    "lastCommit": "2026-12-10",
+    "stars": 281,
+    "lastCommit": "2026-12-17",
     "openIssues": 74,
-    "totalIssues": 1043,
-    "updated_at": "2026-12-11T06:15:11.374Z"
+    "totalIssues": 1053,
+    "updated_at": "2026-12-19T06:10:12.305Z"
   },
   "theguysudo/ENZO": {
     "stars": 126,
-    "lastCommit": "2026-12-10",
+    "lastCommit": "2026-12-19",
     "openIssues": 5,
     "totalIssues": 7,
-    "updated_at": "2026-12-11T06:15:11.340Z"
+    "updated_at": "2026-12-19T06:10:12.324Z"
   },
   "sandialabs/atlas-ui-3": {
     "stars": 50,
-    "lastCommit": "2026-12-11",
+    "lastCommit": "2026-12-18",
     "openIssues": 36,
-    "totalIssues": 437,
-    "updated_at": "2026-12-11T06:15:11.333Z"
+    "totalIssues": 448,
+    "updated_at": "2026-12-19T06:10:12.459Z"
   },
   "the-open-agent/openagent": {
-    "stars": 5786,
-    "lastCommit": "2026-12-09",
-    "openIssues": 47,
-    "totalIssues": 762,
-    "updated_at": "2026-12-11T06:15:11.343Z"
+    "stars": 5789,
+    "lastCommit": "2026-12-18",
+    "openIssues": 49,
+    "totalIssues": 764,
+    "updated_at": "2026-12-19T06:10:12.411Z"
   },
   "pberlizov/vimin-public": {
-    "stars": 0,
+    "stars": 1,
     "lastCommit": "2026-07-05",
     "openIssues": 0,
     "totalIssues": 0,
-    "updated_at": "2026-12-11T06:15:11.363Z"
+    "updated_at": "2026-12-19T06:10:12.358Z"
   },
   "matthewdcage/llm-swarm-router": {
     "stars": 29,
-    "lastCommit": "2026-12-11",
+    "lastCommit": "2026-12-18",
     "openIssues": 61,
     "totalIssues": 64,
-    "updated_at": "2026-12-11T06:15:11.325Z"
+    "updated_at": "2026-12-19T06:10:12.460Z"
   },
   "Inebrio/Routerly": {
-    "stars": 111,
+    "stars": 112,
     "lastCommit": "2026-11-30",
-    "openIssues": 2,
-    "totalIssues": 55,
-    "updated_at": "2026-12-11T06:15:11.315Z"
+    "openIssues": 3,
+    "totalIssues": 56,
+    "updated_at": "2026-12-19T06:10:12.358Z"
   },
   "antirez/ds4": {
     "stars": 24603,
