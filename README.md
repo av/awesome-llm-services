@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <img src="https://img.shields.io/badge/services-157%2B-blue" alt="Services">
+  <img src="https://img.shields.io/badge/services-158%2B-blue" alt="Services">
   <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fav%2Fawesome-llm-services"><img src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Fav%2Fawesome-llm-services&countColor=%23263759&style=flat" /></a>
   <a href="https://discord.gg/8nDRphrhSF"><img src="https://img.shields.io/badge/Discord-Harbor-blue?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/av/harbor"><img src="https://img.shields.io/badge/av-Harbor-black.svg" alt="av/harbor repo link"></a>
 </p>
 
-A list of **157+** LLM services, tools, and infrastructure for running AI locally. Criteria for inclusion:
+A list of **158+** LLM services, tools, and infrastructure for running AI locally. Criteria for inclusion:
 - Open Source
 - Self-hostable
 - Friendly to containerization (Docker, Podman, etc.)
@@ -26,10 +26,10 @@ Added in this review: [Atlas UI 3](https://github.com/sandialabs/atlas-ui-3), [E
 ## Contents
 
 - [<img src="./assets/message-square.svg" width="16" height="16" style="vertical-align: middle;"> Frontends](#-frontends) - Chat interfaces and web UIs (23)
-- [<img src="./assets/cpu.svg" width="16" height="16" style="vertical-align: middle;"> Backends](#-backends) - Inference engines and model servers (29)
+- [<img src="./assets/cpu.svg" width="16" height="16" style="vertical-align: middle;"> Backends](#-backends) - Inference engines and model servers (30)
 - [<img src="./assets/satellite.svg" width="16" height="16" style="vertical-align: middle;"> Satellites](#-satellites) - Companion services and integrations (97)
 - [<img src="./assets/workflow.svg" width="16" height="16" style="vertical-align: middle;"> Workflow & Automation](#-workflow--automation) - Visual programming platforms (13)
-- [<img src="./assets/plug.svg" width="16" height="16" style="vertical-align: middle;"> API & Proxies](#-api--proxies) - LLM gateways and aggregators (32)
+- [<img src="./assets/plug.svg" width="16" height="16" style="vertical-align: middle;"> API & Proxies](#-api--proxies) - LLM gateways and aggregators (33)
 - [<img src="./assets/audio-lines.svg" width="16" height="16" style="vertical-align: middle;"> Audio & Speech](#-audio--speech) - TTS and STT services (6)
 - [<img src="./assets/terminal.svg" width="16" height="16" style="vertical-align: middle;"> CLI Tools](#-cli-tools) - Terminal-based LLM tools (24)
 - [<img src="./assets/flask-conical.svg" width="16" height="16" style="vertical-align: middle;"> Evaluation](#-evaluation) - Benchmarking and testing (4)
@@ -188,6 +188,11 @@ Native inference engine by antirez for DeepSeek V4, GLM 5.x and Qwen4, tuned for
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 10% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 3.8k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 334 (110 open, 224 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-04-18<br>
 <a href="https://github.com/fedirz/faster-whisper-server"><img src="https://img.shields.io/github/v/release/fedirz/faster-whisper-server?style=flat&label=release&color=7d8590" alt="fedirz/faster-whisper-server release"></a> <a href="https://github.com/fedirz/faster-whisper-server"><img src="https://img.shields.io/github/license/fedirz/faster-whisper-server?style=flat&label=license&color=7d8590" alt="fedirz/faster-whisper-server license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/Audio-000000?style=flat" alt="Audio"> <img src="https://img.shields.io/badge/Partial%20Support-000000?style=flat" alt="Partial Support"><br>
 Legacy version of Speaches, use that instead.
+
+#### <img src="https://www.google.com/s2/favicons?domain=gufo.blog&sz=128" width="14" height="14" style="vertical-align: middle;"> **[gufo](https://github.com/gufo-org/gufo)**<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 58% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 1.7k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 760 (27 open, 733 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-22<br>
+<a href="https://github.com/gufo-org/gufo"><img src="https://img.shields.io/github/v/release/gufo-org/gufo?style=flat&label=release&color=7d8590" alt="gufo-org/gufo release"></a> <a href="https://github.com/gufo-org/gufo"><img src="https://img.shields.io/github/license/gufo-org/gufo?style=flat&label=license&color=7d8590" alt="gufo-org/gufo license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
+AI engine for AMD Ryzen AI (Strix Halo, Strix Point) with native support for Mistral 5 Nano, Qwen4 and DeepSeek V4.1 Flash.
 
 #### <img src="https://github.com/peonist-ai.png?size=200" width="14" height="14" style="vertical-align: middle;"> **[Halogen Flash Server](https://github.com/peonist-ai/halogen-flash-server)**<br>
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 58% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 1.7k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 334 (65 open, 269 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-21<br>
@@ -899,6 +904,11 @@ Zero-dependency, token-efficient database MCP server for Postgres, MySQL, SQL Se
 #### <img src="https://www.google.com/s2/favicons?domain=docker.com&sz=128" width="14" height="14" style="vertical-align: middle;"> **[Docker Model Runner](https://docs.docker.com/ai/model-runner/)**<br>
 <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
 Docker-managed local model runner exposed to Harbor as an OpenAI-compatible backend.
+
+#### <img src="https://www.google.com/s2/favicons?domain=gufo.blog&sz=128" width="14" height="14" style="vertical-align: middle;"> **[gufo](https://github.com/gufo-org/gufo)**<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 58% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 1.7k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 760 (27 open, 733 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-22<br>
+<a href="https://github.com/gufo-org/gufo"><img src="https://img.shields.io/github/v/release/gufo-org/gufo?style=flat&label=release&color=7d8590" alt="gufo-org/gufo release"></a> <a href="https://github.com/gufo-org/gufo"><img src="https://img.shields.io/github/license/gufo-org/gufo?style=flat&label=license&color=7d8590" alt="gufo-org/gufo license"></a> &nbsp; <img src="https://img.shields.io/badge/Backend-000000?style=flat" alt="Backend"> <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
+AI engine for AMD Ryzen AI (Strix Halo, Strix Point) with native support for Mistral 5 Nano, Qwen4 and DeepSeek V4.1 Flash.
 
 #### <img src="https://github.com/peonist-ai.png?size=200" width="14" height="14" style="vertical-align: middle;"> **[Halogen Flash Server](https://github.com/peonist-ai/halogen-flash-server)**<br>
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 58% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 1.7k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 334 (65 open, 269 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-21<br>

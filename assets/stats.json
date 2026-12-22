@@ -1125,5 +1125,12 @@
     "openIssues": 1561,
     "totalIssues": 4969,
     "updated_at": "2026-12-15T06:15:33.167Z"
+  },
+  "gufo-org/gufo": {
+    "stars": 1713,
+    "lastCommit": "2026-12-22",
+    "openIssues": 27,
+    "totalIssues": 760,
+    "updated_at": "2026-12-22T06:12:15.714Z"
   }
 }
