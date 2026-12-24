@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <img src="https://img.shields.io/badge/services-158%2B-blue" alt="Services">
+  <img src="https://img.shields.io/badge/services-159%2B-blue" alt="Services">
   <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fav%2Fawesome-llm-services"><img src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Fav%2Fawesome-llm-services&countColor=%23263759&style=flat" /></a>
   <a href="https://discord.gg/8nDRphrhSF"><img src="https://img.shields.io/badge/Discord-Harbor-blue?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/av/harbor"><img src="https://img.shields.io/badge/av-Harbor-black.svg" alt="av/harbor repo link"></a>
 </p>
 
-A list of **158+** LLM services, tools, and infrastructure for running AI locally. Criteria for inclusion:
+A list of **159+** LLM services, tools, and infrastructure for running AI locally. Criteria for inclusion:
 - Open Source
 - Self-hostable
 - Friendly to containerization (Docker, Podman, etc.)
@@ -21,7 +21,7 @@ Relevance score (<img src="./assets/rocket.svg" width="16" height="16" style="ve
 
 Last maintenance review: **2026-11-11**. Project links, licensing, self-hosting instructions for new submissions, and upstream activity were checked. Archived projects and projects without commits for over a year were removed. Section counts include services listed in more than one section.
 
-Added in this review: [Atlas UI 3](https://github.com/sandialabs/atlas-ui-3), [ENZO](https://github.com/theguysudo/ENZO), [vimin-core](https://github.com/pberlizov/vimin-public), [LLMKube](https://github.com/defilantech/LLMKube), [CorvinOS](https://github.com/CorvinLabs/CorvinOS), [OpenAgent](https://github.com/the-open-agent/openagent), [llm-swarm-router](https://github.com/matthewdcage/llm-swarm-router), [Routerly](https://github.com/Inebrio/Routerly).
+Added in this review: [Atlas UI 3](https://github.com/sandialabs/atlas-ui-3), [ENZO](https://github.com/theguysudo/ENZO), [vimin-core](https://github.com/pberlizov/vimin-public), [LLMKube](https://github.com/defilantech/LLMKube), [CorvinOS](https://github.com/CorvinLabs/CorvinOS), [OpenAgent](https://github.com/the-open-agent/openagent), [llm-swarm-router](https://github.com/matthewdcage/llm-swarm-router), [Routerly](https://github.com/Inebrio/Routerly), [MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin).
 
 ## Contents
 
@@ -29,11 +29,11 @@ Added in this review: [Atlas UI 3](https://github.com/sandialabs/atlas-ui-3), [E
 - [<img src="./assets/cpu.svg" width="16" height="16" style="vertical-align: middle;"> Backends](#-backends) - Inference engines and model servers (30)
 - [<img src="./assets/satellite.svg" width="16" height="16" style="vertical-align: middle;"> Satellites](#-satellites) - Companion services and integrations (97)
 - [<img src="./assets/workflow.svg" width="16" height="16" style="vertical-align: middle;"> Workflow & Automation](#-workflow--automation) - Visual programming platforms (13)
-- [<img src="./assets/plug.svg" width="16" height="16" style="vertical-align: middle;"> API & Proxies](#-api--proxies) - LLM gateways and aggregators (33)
+- [<img src="./assets/plug.svg" width="16" height="16" style="vertical-align: middle;"> API & Proxies](#-api--proxies) - LLM gateways and aggregators (34)
 - [<img src="./assets/audio-lines.svg" width="16" height="16" style="vertical-align: middle;"> Audio & Speech](#-audio--speech) - TTS and STT services (6)
 - [<img src="./assets/terminal.svg" width="16" height="16" style="vertical-align: middle;"> CLI Tools](#-cli-tools) - Terminal-based LLM tools (24)
 - [<img src="./assets/flask-conical.svg" width="16" height="16" style="vertical-align: middle;"> Evaluation](#-evaluation) - Benchmarking and testing (4)
-- [<img src="./assets/wrench.svg" width="16" height="16" style="vertical-align: middle;"> MCP Tools](#-mcp-tools) - Model Context Protocol (22)
+- [<img src="./assets/wrench.svg" width="16" height="16" style="vertical-align: middle;"> MCP Tools](#-mcp-tools) - Model Context Protocol (23)
 
 ---
 
@@ -955,6 +955,11 @@ Runs multiple llama.cpp servers on demand for seamless switching between them.
 <a href="https://github.com/matthewdcage/llm-swarm-router"><img src="https://img.shields.io/github/v/release/matthewdcage/llm-swarm-router?style=flat&label=release&color=7d8590" alt="matthewdcage/llm-swarm-router release"></a> <a href="https://github.com/matthewdcage/llm-swarm-router"><img src="https://img.shields.io/github/license/matthewdcage/llm-swarm-router?style=flat&label=license&color=7d8590" alt="matthewdcage/llm-swarm-router license"></a> &nbsp; <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
 Self-hosted LAN mesh router for local LLM backends, exposing OpenAI-compatible and Anthropic Messages APIs.
 
+#### <img src="https://www.google.com/s2/favicons?domain=martllm.com&sz=128" width="14" height="14" style="vertical-align: middle;"> **[MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin)**<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 0% &nbsp; <img src="./assets/star-b0.svg" width="16" height="16" style="vertical-align: middle;"> 0 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 0 (0 open, 0 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-23<br>
+<a href="https://github.com/AL-Global-Org/martllm-claude-plugin"><img src="https://img.shields.io/github/v/release/AL-Global-Org/martllm-claude-plugin?style=flat&label=release&color=7d8590" alt="AL-Global-Org/martllm-claude-plugin release"></a> <a href="https://github.com/AL-Global-Org/martllm-claude-plugin"><img src="https://img.shields.io/github/license/AL-Global-Org/martllm-claude-plugin?style=flat&label=license&color=7d8590" alt="AL-Global-Org/martllm-claude-plugin license"></a> &nbsp; <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"> <img src="https://img.shields.io/badge/Tools-000000?style=flat" alt="Tools"><br>
+Hosted model marketplace API behind one OpenAI-compatible key and one MCP endpoint, quoting the cost of each call before it runs across 1,462 image, video, speech, music and chat models. The service is hosted and closed-source, so the projectUrl is its MIT Claude Code plugin (new repo, hence the low relevance score and star count); a keyless public endpoint serves browsing and quoting.
+
 #### <img src="https://github.com/mindsdb.png?size=200" width="14" height="14" style="vertical-align: middle;"> **[MindsDB](https://github.com/mindsdb/mindsdb)**<br>
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 52% &nbsp; <img src="./assets/star-b3.svg" width="16" height="16" style="vertical-align: middle;"> 39.9k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 4.4k (3 open, 4.4k closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-10-23<br>
 <a href="https://github.com/mindsdb/mindsdb"><img src="https://img.shields.io/github/v/release/mindsdb/mindsdb?style=flat&label=release&color=7d8590" alt="mindsdb/mindsdb release"></a> <a href="https://github.com/mindsdb/mindsdb"><img src="https://img.shields.io/github/license/mindsdb/mindsdb?style=flat&label=license&color=7d8590" alt="mindsdb/mindsdb license"></a> &nbsp; <img src="https://img.shields.io/badge/Satellite-000000?style=flat" alt="Satellite"> <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"><br>
@@ -1240,6 +1245,11 @@ Fact-driven development CLI for project specs that agents can verify and impleme
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 97% &nbsp; <img src="./assets/star-b3.svg" width="16" height="16" style="vertical-align: middle;"> 275.0k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 46.5k (22.2k open, 24.4k closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-21<br>
 <a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/github/v/release/NousResearch/hermes-agent?style=flat&label=release&color=7d8590" alt="NousResearch/hermes-agent release"></a> <a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/github/license/NousResearch/hermes-agent?style=flat&label=license&color=7d8590" alt="NousResearch/hermes-agent license"></a> &nbsp; <img src="https://img.shields.io/badge/Satellite-000000?style=flat" alt="Satellite"> <img src="https://img.shields.io/badge/CLI-000000?style=flat" alt="CLI"> <img src="https://img.shields.io/badge/Tools-000000?style=flat" alt="Tools"><br>
 Autonomous AI agent with persistent memory, skills, and multi-platform gateway.
+
+#### <img src="https://www.google.com/s2/favicons?domain=martllm.com&sz=128" width="14" height="14" style="vertical-align: middle;"> **[MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin)**<br>
+<img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 0% &nbsp; <img src="./assets/star-b0.svg" width="16" height="16" style="vertical-align: middle;"> 0 &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 0 (0 open, 0 closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-23<br>
+<a href="https://github.com/AL-Global-Org/martllm-claude-plugin"><img src="https://img.shields.io/github/v/release/AL-Global-Org/martllm-claude-plugin?style=flat&label=release&color=7d8590" alt="AL-Global-Org/martllm-claude-plugin release"></a> <a href="https://github.com/AL-Global-Org/martllm-claude-plugin"><img src="https://img.shields.io/github/license/AL-Global-Org/martllm-claude-plugin?style=flat&label=license&color=7d8590" alt="AL-Global-Org/martllm-claude-plugin license"></a> &nbsp; <img src="https://img.shields.io/badge/API-000000?style=flat" alt="API"> <img src="https://img.shields.io/badge/Tools-000000?style=flat" alt="Tools"><br>
+Hosted model marketplace API behind one OpenAI-compatible key and one MCP endpoint, quoting the cost of each call before it runs across 1,462 image, video, speech, music and chat models. The service is hosted and closed-source, so the projectUrl is its MIT Claude Code plugin (new repo, hence the low relevance score and star count); a keyless public endpoint serves browsing and quoting.
 
 #### <img src="https://github.com/IBM.png?size=200" width="14" height="14" style="vertical-align: middle;"> **[MCP Forge](https://github.com/IBM/mcp-context-forge)**<br>
 <img src="./assets/rocket.svg" width="16" height="16" style="vertical-align: middle;"> 65% &nbsp; <img src="./assets/star-b2.svg" width="16" height="16" style="vertical-align: middle;"> 5.0k &nbsp; <img src="./assets/circle-dot.svg" width="16" height="16" style="vertical-align: middle;"> issues 3.9k (801 open, 3.1k closed) &nbsp; <img src="./assets/git-commit-horizontal.svg" width="16" height="16" style="vertical-align: middle;"> 2026-12-18<br>

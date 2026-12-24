@@ -1132,5 +1132,12 @@
     "openIssues": 27,
     "totalIssues": 760,
     "updated_at": "2026-12-22T06:12:15.714Z"
+  },
+  "AL-Global-Org/martllm-claude-plugin": {
+    "stars": 0,
+    "lastCommit": "2026-12-23",
+    "openIssues": 0,
+    "totalIssues": 0,
+    "updated_at": "2026-12-24T15:50:56.958Z"
   }
 }
