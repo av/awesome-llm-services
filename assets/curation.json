@@ -71,6 +71,15 @@
         "API"
       ],
       "tooltip": "Self-hosted OpenAI- and Anthropic-compatible gateway with routing policies, cost tracking, and budget enforcement."
+    },
+    {
+      "handle": "olivares-ai",
+      "name": "Olivares AI",
+      "projectUrl": "https://github.com/olivaresai/olivares",
+      "tags": [
+        "Satellite"
+      ],
+      "tooltip": "Self-hosted Linux server for running coding agents and local LLM backends in browser sessions with approvals and signed audit records."
     }
   ],
   "excludedRepositories": {
