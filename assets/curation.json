@@ -71,6 +71,17 @@
         "API"
       ],
       "tooltip": "Self-hosted OpenAI- and Anthropic-compatible gateway with routing policies, cost tracking, and budget enforcement."
+    },
+    {
+      "handle": "martllm",
+      "name": "MartLLM",
+      "projectUrl": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+      "tags": [
+        "API",
+        "Tools"
+      ],
+      "tooltip": "Hosted model marketplace API behind one OpenAI-compatible key and one MCP endpoint, quoting the cost of each call before it runs across 1,462 image, video, speech, music and chat models. The service is hosted and closed-source, so the projectUrl is its MIT Claude Code plugin (new repo, hence the low relevance score and star count); a keyless public endpoint serves browsing and quoting.",
+      "logo": "https://www.google.com/s2/favicons?domain=martllm.com&sz=128"
     }
   ],
   "excludedRepositories": {
